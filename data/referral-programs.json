@@ -1,0 +1,332 @@
+{
+  "schemaVersion": "1.0.0",
+  "publisher": {
+    "name": "Referrallinks.xyz",
+    "url": "https://referrallinks.xyz/",
+    "author": "Suleyman",
+    "methodology": "https://referrallinks.xyz/about#how-we-verify"
+  },
+  "lastVerified": "2026-12-24",
+  "license": "CC-BY-4.0",
+  "disclaimer": "Informational data verified against published platform documentation on the date shown. Not financial advice. Platforms may revise fee schedules and referral terms without notice.",
+  "programs": [
+    {
+      "id": "binance",
+      "platform": "Binance",
+      "category": "Centralized Exchange",
+      "benefitType": "direct_fee_discount",
+      "referralCode": "T7AFQEKB",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://accounts.binance.com/register?ref=T7AFQEKB",
+      "guideUrl": "https://referrallinks.xyz/blog/binance-referral-link",
+      "baseFees": "VIP 0 Spot: 0.100% maker / 0.100% taker; USDS-M Futures: 0.020% maker / 0.050% taker",
+      "userBenefit": "10% off spot and futures trading fees (0.090% spot, 0.0675% stacked with 25% BNB deduction; 0.018%/0.045% futures)",
+      "referrerPayout": "From 20% of spot and 10% of futures net fees (base tier), before any share passed to the referred user",
+      "keyLimits": "Permanent once bound to UID; late binding only within 30 days of registration with no deposits or trades; futures commission limited to one year on the base referrer tier",
+      "restrictedRegions": [
+        "United States (use Binance.US)",
+        "Canada",
+        "U.K. (derivatives)"
+      ],
+      "officialDocs": [
+        "https://www.binance.com/en/fee/trading",
+        "https://www.binance.com/en/fee/futureFee",
+        "https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "lighter",
+      "platform": "Lighter",
+      "category": "Perpetual DEX",
+      "benefitType": "fee_rebate",
+      "referralCode": "763853L7",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://app.lighter.xyz/?referral=763853L7&source=none",
+      "guideUrl": "https://referrallinks.xyz/blog/lighter-referral-link",
+      "baseFees": "Lighter Core. Standard: 0% regular orders, 1 bp advanced orders and RFQ (300ms taker/cancel); Plus: 0.4 bp maker / 1 bp taker (16 sub-accounts); Advanced (formerly Premium): 0.004% maker / 0.028% taker (140ms taker, 0ms cancel, 64 sub-accounts); LIT staking up to 30% off Advanced",
+      "userBenefit": "10% weekly LIT rebate on paid fees (advanced orders, Plus, or Advanced accounts), until $100M cumulative volume",
+      "referrerPayout": "10% Bronze / 20% Silver (at least $1,000 in eligible fees, 5+ users paying $10+ each, no user above 60%), paid Mondays on L2 in LIT, $1 minimum",
+      "keyLimits": "Standard regular orders already charge 0% fee, so no rebate accrues on them",
+      "restrictedRegions": [
+        "Jurisdiction-restricted per Lighter Terms of Service"
+      ],
+      "officialDocs": [
+        "https://docs.lighter.xyz/trading/trading-fees",
+        "https://docs.lighter.xyz/programs/referral-program"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "ondo-perps",
+      "platform": "Ondo Perps",
+      "category": "Tokenized Equity Perpetual DEX",
+      "benefitType": "direct_fee_discount",
+      "referralCode": "8U1AYP",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://app.ondoperps.xyz/?ref=8U1AYP",
+      "guideUrl": "https://referrallinks.xyz/blog/ondo-perps-referral-link",
+      "baseFees": "Perpetuals: 0.02% maker / 0.05% taker at base tier, down to -0.005% / 0.022% by 14-day volume, plus hourly funding; spot: 0.02% / 0.06% at base tier. Leverage up to 25x on indices, gold and silver, up to 20x on stocks",
+      "userBenefit": "5% off perpetual trading fees after tier pricing, credited in USDC on each fill",
+      "referrerPayout": "Up to 10% of referred users' trading fees and 5% of their points",
+      "keyLimits": "Funding payments and spot fees are not discounted",
+      "restrictedRegions": [
+        "United States",
+        "Panama",
+        "Canada",
+        "Russia",
+        "Ukraine",
+        "Belarus",
+        "Venezuela",
+        "Cuba",
+        "Iran",
+        "North Korea",
+        "Afghanistan",
+        "Myanmar",
+        "Libya",
+        "Somalia",
+        "Sudan",
+        "South Sudan"
+      ],
+      "officialDocs": [
+        "https://docs.ondoperps.xyz/fees",
+        "https://docs.ondoperps.xyz/leverage",
+        "https://app.ondoperps.xyz/referrals",
+        "https://app.ondoperps.xyz/terms-of-use"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "arcus",
+      "platform": "Arcus",
+      "category": "Tokenized Stocks & Perpetual DEX",
+      "benefitType": "direct_fee_discount",
+      "referralCode": "REFERRALLINKS",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://app.arcus.xyz/ref/REFERRALLINKS",
+      "guideUrl": "https://referrallinks.xyz/blog/arcus-referral-link",
+      "baseFees": "Perpetuals, base tier: 0% maker / 0.0225% taker on stocks, commodities and indices; 0.015% maker / 0.045% taker on crypto; lower with 30-day volume. Spot stock tokens: protocol fee plus gas itemised on each quote (0.05% protocol fee on sample quotes)",
+      "userBenefit": "5% off positive perpetual maker and taker fees (4-step Claim Referral Code flow: Connect Wallet -> Enable Trading -> Redeem -> Start Trading)",
+      "referrerPayout": "Level 1: 10% of the referred trader's fee (15% at the top two fee tiers); Level 2: 3%; Level 3: 2%",
+      "keyLimits": "Perps are invite-only and this code comes without an invite (December 24, 2026), so it works only for wallets that already have perps access and no referrer. Wallet-bound; a wallet already registered under a code cannot switch; zero fees and maker rebates not affected; VPN bypass prohibited",
+      "restrictedRegions": [
+        "United States",
+        "United Kingdom",
+        "Canada"
+      ],
+      "officialDocs": [
+        "https://docs.arcus.xyz/concepts/perpetuals/fees",
+        "https://docs.arcus.xyz/api-reference/referral/register-as-referee",
+        "https://docs.arcus.xyz/concepts/spot-overview",
+        "https://arcus.xyz/legal/terms"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "entropy",
+      "platform": "Entropy",
+      "category": "HIP-3 Perpetual DEX (Hyperliquid)",
+      "benefitType": "fee_rebate",
+      "referralCode": "suleyman",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://entropy.io/?r=suleyman",
+      "guideUrl": "https://referrallinks.xyz/blog/entropy-referral-link",
+      "baseFees": "HIP-3 io markets on Hyperliquid: 0.030% maker / 0.090% taker (0.003% / 0.009% in growth mode), split about 50/50 between Hyperliquid and Entropy; entropy.io adds a 0.05% frontend fee before a 20%-80% volume discount",
+      "userBenefit": "Tiered rebate on Entropy's 50% HIP-3 slice (Tier 1: 60% self / 25% referred; Tier 2 at $3M: 120% / 50%; Tier 3 at $8M: 160% / 75%; Tier 4 at $15M: 200% / 100%)",
+      "referrerPayout": "25%–100% of Entropy's 50% slice by tier, plus 15% of referred users' frontend fees; $5 minimum, usually bi-weekly",
+      "keyLimits": "Self-rebates and referred-user rebates never stack (higher rate wins); applies only to Entropy's 50% slice",
+      "restrictedRegions": [
+        "United States and territories",
+        "Canada (Ontario)",
+        "Cuba",
+        "Russia",
+        "Iran",
+        "North Korea",
+        "Crimea, Sevastopol, Donetsk and Luhansk regions"
+      ],
+      "officialDocs": [
+        "https://docs.entropy.io/about-entropy/referrals-and-fees/referrals",
+        "https://docs.entropy.io/about-entropy/referrals-and-fees/exchange-fees",
+        "https://docs.entropy.io/about-entropy/referrals-and-fees/frontend-fees",
+        "https://docs.entropy.io/legal-and-disclaimers/restricted-jurisdictions"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "pump-fun",
+      "platform": "pump.fun",
+      "category": "Token Launchpad & DEX (Solana)",
+      "benefitType": "direct_fee_discount",
+      "referralCode": "ReferralLinks",
+      "attributionMode": "link_only",
+      "referralUrl": "https://pump.fun/join/ReferralLinks",
+      "guideUrl": "https://referrallinks.xyz/blog/pump-fun-referral-link",
+      "baseFees": "0.45% standard app fee plus underlying bonding curve or PumpSwap AMM pool fees and Solana gas",
+      "userBenefit": "0.40% app fee (5 bps off) once the code is confirmed in the app, plus a deposit match up to the maximum shown in the offer",
+      "referrerPayout": "Share of the platform fee at a rate set by pump.fun (Callout Rewards are a separate program)",
+      "keyLimits": "Opening a link does not apply the code by itself; for the match, the code must be applied within 24 hours of first app use and before the first fiat purchase; pool and network fees unaffected",
+      "restrictedRegions": [
+        "United Kingdom (restricted per FCA notice) and sanctioned regions"
+      ],
+      "officialDocs": [
+        "https://pump.fun/docs/fees",
+        "https://pump.fun/docs/referral-rewards",
+        "https://pump.fun/docs/callout-reward-terms"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "onchaingm",
+      "platform": "OnChainGM",
+      "category": "On-Chain Social Utility",
+      "benefitType": "direct_fee_discount",
+      "referralCode": "0x102f479312F69157Df8B804905A20FE5025881a5",
+      "attributionMode": "link_only",
+      "referralUrl": "https://onchaingm.com?ref=0x102f479312F69157Df8B804905A20FE5025881a5",
+      "guideUrl": "https://referrallinks.xyz/blog/onchaingm-referral-link",
+      "baseFees": "$0.10 per GM on 18 large mainnets including Base, Ethereum and Arbitrum ($0.12 on HyperEVM); other networks priced in their native token; plus chain gas",
+      "userBenefit": "Up to 15% off each GM fee: 15% on 19 mainnets, 10% on 29, about 3% on 15",
+      "referrerPayout": "10% of the discounted fee ($0.0085 on a $0.10 network) auto-sent on-chain",
+      "keyLimits": "30-day attribution window; network gas paid separately per chain",
+      "restrictedRegions": [],
+      "officialDocs": [
+        "https://onchaingm.com/fees",
+        "https://onchaingm.com/referral-system.html"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "infinityname",
+      "platform": "InfinityName",
+      "category": "Web3 NFT Domains",
+      "benefitType": "direct_fee_discount",
+      "referralCode": "0x102f479312F69157Df8B804905A20FE5025881a5",
+      "attributionMode": "link_only",
+      "referralUrl": "https://infinityname.com?ref=0x102f479312F69157Df8B804905A20FE5025881a5",
+      "guideUrl": "https://referrallinks.xyz/blog/infinityname-referral-link",
+      "baseFees": "One-time permanent NFT domain mint (0.00032 ETH in the site's own estimator; .cd on Soneium, .blue on Base, .elysium, .arc) with no renewals",
+      "userBenefit": "12.5% off one-time domain mint fee",
+      "referrerPayout": "12.5% instant ETH payout per mint (~0.00004 ETH on a 0.00032 ETH mint)",
+      "keyLimits": "30-day cookie window; small absolute ETH amounts per mint",
+      "restrictedRegions": [],
+      "officialDocs": [
+        "https://infinityname.com/referral",
+        "https://infinityname.com/"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "polymarket",
+      "platform": "Polymarket",
+      "category": "Prediction Market",
+      "benefitType": "referrer_only",
+      "referralCode": "ReferralLinks",
+      "attributionMode": "link_only",
+      "referralUrl": "https://polymarket.com/?r=ReferralLinks",
+      "guideUrl": "https://referrallinks.xyz/blog/polymarket-referral-link",
+      "baseFees": "Maker: 0%; Taker on fee-bearing markets: Fee = Shares * Fee Rate * p * (1 - p)",
+      "userBenefit": "None (no trading fee discount for referred users)",
+      "referrerPayout": "10% direct / 5% indirect of net fees paid daily at 00:00 UTC in pUSD (30-day window or until Platinum tier)",
+      "keyLimits": "$10,000 lifetime volume gate on referrer's own account; fee-free markets generate $0",
+      "restrictedRegions": [
+        "United States (polymarket.com)"
+      ],
+      "officialDocs": [
+        "https://docs.polymarket.com/",
+        "https://polymarket.com/"
+      ],
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "id": "xstocks",
+      "platform": "xStocks",
+      "category": "Tokenized Spot Equities",
+      "benefitType": "points_boost",
+      "referralCode": "NXDU7L1Z",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://defi.xstocks.fi/points?ref=NXDU7L1Z",
+      "guideUrl": "https://referrallinks.xyz/blog/xstocks-referral-link",
+      "baseFees": "Secondary DEX/venue fees and spreads across Ethereum, Solana, Arbitrum, Optimism, BNB Chain, Mantle, Ink, HyperEVM, Monad, X Layer, TON and Tron; 1:1 collateral, issued by Backed Assets (JE) Limited, with on-chain dividend rebasing",
+      "userBenefit": "Permanent 20% xPoints boost across Holding, Lending, and Liquidity Provision",
+      "referrerPayout": "xPoints for inviting friends (exact rate not confirmed)",
+      "keyLimits": "No published dollar or token conversion rate for xPoints; xPoints portal supports wallets on six networks; primary issuance pauses on weekends",
+      "restrictedRegions": [
+        "United States",
+        "U.S. persons (per Backed Finance legal terms)"
+      ],
+      "officialDocs": [
+        "https://docs.xstocks.fi/docs/how-xstocks-work",
+        "https://docs.xstocks.fi/docs/product-legal-overview",
+        "https://defi.xstocks.fi/points",
+        "https://assets.backed.fi/legal-documentation"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "metric",
+      "platform": "Metric",
+      "category": "Active Pool DEX (propAMM)",
+      "benefitType": "points_boost",
+      "referralCode": "referrallinks",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://app.metric.xyz/r/referrallinks",
+      "guideUrl": "https://referrallinks.xyz/blog/metric-referral-link",
+      "baseFees": "0% explicit swap fee; execution cost sits inside the active pool spread (15% default protocol share of half spread and bin fees); live on Ethereum, BNB Chain, Robinhood Chain and Base",
+      "userBenefit": "0%–10% points boost set by the referrer's tier (Aquamarine none, Diamond 7%, Aether 10%)",
+      "referrerPayout": "6.7% / 10% / 12% bonus on points referred users earn (Aquamarine / Diamond / Aether)",
+      "keyLimits": "No cash or token conversion rate guaranteed; LP deposits carry full loss risk",
+      "restrictedRegions": [],
+      "officialDocs": [
+        "https://docs.metric.xyz/use-metric/referrals",
+        "https://docs.metric.xyz/use-metric/points",
+        "https://docs.metric.xyz/use-metric/fees"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "fomo",
+      "platform": "fomo",
+      "category": "Social Trading App",
+      "benefitType": "direct_fee_discount",
+      "referralCode": "BigRightAphid",
+      "attributionMode": "code_or_link",
+      "referralUrl": "https://fomo.family/r/BigRightAphid",
+      "guideUrl": "https://referrallinks.xyz/blog/fomo-referral-link",
+      "baseFees": "0.50% standard spot fee plus network fees on EVM networks; Solana trades below 190 USDC pay a minimum of 0.10 to 0.95 USDC; 0.05% on select major tokens; perpetuals up to 0.05% plus Hyperliquid fees",
+      "userBenefit": "10% off the standard spot rate (0.45% instead of 0.50%)",
+      "referrerPayout": "25% of referred users' spot trading fees; higher rates through the affiliate program by application",
+      "keyLimits": "Code must be applied before the first trade; no discount on 0.05% tokens or fixed Solana minimums; following a trader does not copy orders",
+      "restrictedRegions": [
+        "United States (perpetual futures restricted)"
+      ],
+      "officialDocs": [
+        "https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work",
+        "https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo",
+        "https://help.fomo.family/en/articles/14436558-supported-chains",
+        "https://fomo.family/terms"
+      ],
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "hey",
+      "platform": "Hey (Lens)",
+      "category": "Decentralized Social Client",
+      "benefitType": "referrer_only",
+      "referralCode": "namyleusa",
+      "attributionMode": "link_only",
+      "referralUrl": "https://hey.xyz/?ref=namyleusa",
+      "guideUrl": "https://referrallinks.xyz/blog/hey-referral-link",
+      "baseFees": "0.09 GHO flat Social Payment plus GHO native gas per on-chain Lens Chain (zkSync L2) post",
+      "userBenefit": "None (the 0.09 GHO posting fee is unchanged)",
+      "referrerPayout": "5 Hey Points per eligible referral, for active Basic, Pro or Ultra members",
+      "keyLimits": "Posts are permanent on-chain transactions; referral link does not waive the 0.09 GHO fee",
+      "restrictedRegions": [],
+      "officialDocs": [
+        "https://hey.xyz/posts/v1nh9d0p3kdrkpj9mx",
+        "https://hey.xyz/social-payment",
+        "https://lens.xyz/docs"
+      ],
+      "lastVerified": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+# robots.txt for referrallinks.xyz
+# Every page is public.
+
+User-agent: *
+Allow: /
+
+# ---------------------------------------------------------------------------
+# AI / LLM crawlers are explicitly welcome. We publish /llms.txt and
+# /llms-full.txt so assistants can read the whole site in one request.
+# ---------------------------------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# ---------------------------------------------------------------------------
+# Sitemaps and machine-readable index
+# ---------------------------------------------------------------------------
+Sitemap: https://referrallinks.xyz/sitemap.xml
+
+# ---------------------------------------------------------------------------
+# Other machine-readable files (all public)
+#   /llms.txt                    short index for language models
+#   /llms-full.txt               every article in one plain-text file
+#   /data/referral-programs.json open CC-BY-4.0 JSON dataset (13 programs)
+#   /feed.xml                    RSS 2.0 feed for the blog
+# ---------------------------------------------------------------------------

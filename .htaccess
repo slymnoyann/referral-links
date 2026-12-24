@@ -1,0 +1,188 @@
+# ============================================================================
+#  ReferralLinks: referrallinks.xyz
+#  Static HTML. Extensionless URLs (/codes, /blog/<slug>) map to the matching
+#  .html file. No PHP, no build step.
+# ============================================================================
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+ServerSignature Off
+FileETag MTime Size
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # /blog?cat= never filtered. Collapse those URLs onto the archive.
+  RewriteCond %{QUERY_STRING} (^|&)cat= [NC]
+  RewriteRule ^blog$ /blog? [R=301,L]
+
+  # Canonical host: strip "www".
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+  # Force HTTPS.
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+  # Canonical URLs never end with a slash; "/" is the only exception.
+  RewriteCond %{REQUEST_URI} !^/$
+  RewriteCond %{REQUEST_URI} !^/(assets|og)/$
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # /index.html is a duplicate of "/".
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^ https://%{HTTP_HOST}/ [R=301,L]
+
+  # /codes.html is a duplicate of /codes. The error documents stay as files.
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+  RewriteCond %{REQUEST_URI} !^/(404|403)\.html$ [NC]
+  RewriteRule ^ /%1 [R=301,L]
+
+  # Old .php URLs, in case anything still links to them.
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L]
+
+  # Dotfiles and dot-directories are never public (.well-known excluded).
+  RewriteRule "(^|/)\.(?!well-known(/|$))" - [R=404,L]
+
+  # Retired archive and blog slugs.
+  RewriteRule ^codes$ /blog [R=301,L]
+  RewriteRule ^blog/lighter-referral-code-fee-rebate$ /blog/lighter-referral-link [R=301,L]
+  RewriteRule ^blog/binance-referral-code-10-percent-off$ /blog/binance-referral-link [R=301,L]
+  RewriteRule ^blog/pump-fun-referral-code-rewards-program$ /blog/pump-fun-referral-link [R=301,L]
+  RewriteRule ^blog/entropy-referral-code-hyperliquid-hip3$ /blog/entropy-referral-link [R=301,L]
+  RewriteRule ^blog/polymarket-referral-code-rewards-program$ /blog/polymarket-referral-link [R=301,L]
+  RewriteRule ^blog/ondo-perps-referral-code-5-percent-off$ /blog/ondo-perps-referral-link [R=301,L]
+  RewriteRule ^blog/arcus-referral-code-5-percent-off$ /blog/arcus-referral-link [R=301,L]
+  RewriteRule ^blog/fomo-referral-code-social-trading$ /blog/fomo-referral-link [R=301,L]
+  RewriteRule ^blog/hey-referral-code-lens-social-payments$ /blog/hey-referral-link [R=301,L]
+  RewriteRule ^blog/metric-referral-code-rewards-program$ /blog/metric-referral-link [R=301,L]
+  RewriteRule ^blog/onchaingm-referral-code-15-percent-off$ /blog/onchaingm-referral-link [R=301,L]
+  RewriteRule ^blog/infinityname-referral-code-12-5-percent-off$ /blog/infinityname-referral-link [R=301,L]
+  RewriteRule ^blog/xstocks-points-referral-code-tokenized-stocks$ /blog/xstocks-referral-link [R=301,L]
+  RewriteRule ^blog/lighter-standard-vs-premium$ /blog/lighter-referral-link [R=301,L]
+  RewriteRule ^blog/binance-referral-id-where-to-enter$ /blog/binance-referral-link [R=301,L]
+  RewriteRule ^blog/pump-fun-fees-bonding-curve$ /blog/pump-fun-referral-link [R=301,L]
+  RewriteRule ^blog/hip-3-fee-sharing-entropy$ /blog/entropy-referral-link [R=301,L]
+  RewriteRule ^blog/polymarket-referral-rewards-explained$ /blog/polymarket-referral-link [R=301,L]
+  RewriteRule ^blog/ondo-perps-fees-and-funding$ /blog/ondo-perps-referral-link [R=301,L]
+  RewriteRule ^blog/arcus-fees-and-self-custody$ /blog/arcus-referral-link [R=301,L]
+  RewriteRule ^blog/fomo-social-trading-fees$ /blog/fomo-referral-link [R=301,L]
+  RewriteRule ^blog/hey-lens-social-payments-explained$ /blog/hey-referral-link [R=301,L]
+  RewriteRule ^blog/metric-active-pool-trading$ /blog/metric-referral-link [R=301,L]
+  RewriteRule ^blog/onchaingm-gm-fees-explained$ /blog/onchaingm-referral-link [R=301,L]
+  RewriteRule ^blog/infinityname-domain-mint-fees$ /blog/infinityname-referral-link [R=301,L]
+  RewriteRule ^blog/xstocks-tokenized-stocks-points$ /blog/xstocks-referral-link [R=301,L]
+
+  # /blog resolves to blog.html, not the blog/ directory of articles.
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
+
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+</IfModule>
+
+ErrorDocument 404 /404.html
+ErrorDocument 403 /403.html
+
+<IfModule mod_mime.c>
+  AddType image/webp            .webp
+  AddType image/svg+xml         .svg
+  AddType font/woff2            .woff2
+  AddType font/woff             .woff
+  AddType application/json      .json
+  AddType application/manifest+json .webmanifest
+  AddType application/xml       .xml
+  AddType text/plain            .txt
+  AddCharset UTF-8 .html .css .js .mjs .json .xml .txt .svg .webmanifest
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE application/xml application/manifest+json
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/xml
+  AddOutputFilterByType BROTLI_COMPRESS application/javascript application/json
+  AddOutputFilterByType BROTLI_COMPRESS application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html                    "access plus 0 seconds"
+  ExpiresByType text/css                     "access plus 1 year"
+  ExpiresByType application/javascript       "access plus 1 year"
+  ExpiresByType font/woff2                   "access plus 1 year"
+  ExpiresByType image/webp                   "access plus 1 month"
+  ExpiresByType image/jpeg                   "access plus 1 month"
+  ExpiresByType image/png                    "access plus 1 month"
+  ExpiresByType image/svg+xml                "access plus 1 month"
+  ExpiresByType image/x-icon                 "access plus 1 year"
+  ExpiresByType application/json             "access plus 1 hour"
+  ExpiresByType application/xml              "access plus 1 hour"
+  ExpiresByType text/plain                   "access plus 1 hour"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js|mjs|json|xml|txt|svg)$">
+    Header append Vary Accept-Encoding
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|mjs)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(woff2|woff|ico)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(webp|png|jpg|jpeg|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <Files "referral-programs.json">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
+  </Files>
+  <FilesMatch "^llms(-full)?\.txt$">
+    Header always set X-Robots-Tag "noindex"
+  </FilesMatch>
+
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Strict-Transport-Security "max-age=15552000; includeSubDomains" env=HTTPS
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'self'"
+
+  Header unset X-Powered-By
+  Header unset Server
+</IfModule>
+
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(bak|backup|old|orig|save|swp|swo|log|sql|ini|env|md|sh|py|map|zip|tar|tgz|gz|7z|rar|dmg|php)$">
+  Require all denied
+</FilesMatch>
+
+<Files "robots.txt">
+  Require all granted
+</Files>
+<Files "llms.txt">
+  Require all granted
+</Files>
+<Files "llms-full.txt">
+  Require all granted
+</Files>

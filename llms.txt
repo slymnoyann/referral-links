@@ -1,0 +1,42 @@
+# Referrallinks.xyz
+
+> Referrallinks.xyz publishes plain-language guides and cross-platform audits of crypto referral programs: what you save, what the referrer earns, and the catch.
+
+## What this site is
+
+- Long-form **platform guides** (13) and **cross-platform comparison audits** (3) checked against live primary fee schedules, rebate limits, and regional restrictions.
+- Informational content about fee structures, security, and risk. **Not financial advice.**
+- Some outbound links are referral links (`rel="sponsored nofollow"`) and may earn the site a commission at no extra cost to the reader.
+
+## Core pages & structured data
+
+- [Home](https://referrallinks.xyz/): All 13 referral codes on one page, searchable, with what each one saves and when to enter it.
+- [Blog](https://referrallinks.xyz/blog): All 16 guides with the date each one was last updated.
+- [Open JSON Dataset](https://referrallinks.xyz/data/referral-programs.json): Machine-readable CC-BY-4.0 dataset of all 13 referral programs (fees, discounts, referrer rules, geo-blocks, official docs).
+- [About](https://referrallinks.xyz/about): Who writes the guides and how each program is verified.
+- [Author](https://referrallinks.xyz/authors/suleyman): Suleyman, who researches, writes, and dates every guide.
+- [Privacy policy](https://referrallinks.xyz/privacy-policy): The site stores no accounts and sets no analytics cookies.
+- [Affiliate disclosure](https://referrallinks.xyz/affiliate-disclosure): How affiliate commissions work and what they do not change.
+- [RSS feed](https://referrallinks.xyz/feed.xml): Published guides in RSS 2.0 format.
+
+## Cross-platform comparisons
+
+- [Crypto Referral Codes: Which Ones Lower Your Fees?](https://referrallinks.xyz/blog/crypto-referral-discounts-vs-referrer-rebates): We compared 13 crypto referral programs: 9 lower your fees, 2 only boost points, and 2 pay just the person who shared the link. See which is which.
+- [Perp DEX Fees Compared: Lighter, Arcus, Ondo, Entropy](https://referrallinks.xyz/blog/perp-dex-fees-compared): Maker and taker fees, the cost of $100,000 a month, and what a referral code really saves on Lighter, Arcus, Ondo Perps and Entropy, side by side.
+- [Tokenized Stocks: xStocks vs Ondo Perps vs Arcus](https://referrallinks.xyz/blog/tokenized-stocks-compared): Spot tokens or leveraged perps? How xStocks, Ondo Perps and Arcus differ on fees, dividends, weekend prices, referral codes and blocked countries.
+
+## Platform guides
+
+- [Lighter Referral Code: 763853L7](https://referrallinks.xyz/blog/lighter-referral-link): Use code “763853L7” when you open a Lighter account and 10% of the trading fees you pay comes back to you every week in LIT.
+- [xStocks Referral Code: NXDU7L1Z](https://referrallinks.xyz/blog/xstocks-referral-link): Use code “NXDU7L1Z” on xStocks and you get a permanent 20% boost on xPoints.
+- [Entropy Referral Code: suleyman](https://referrallinks.xyz/blog/entropy-referral-link): Use code “suleyman” on Entropy and you get back 25% to 100% of its share of the trading fee, if that beats your own 60% rebate.
+- [InfinityName Referral Code: 0x102f…81a5](https://referrallinks.xyz/blog/infinityname-referral-link): Use code “0x102f…81a5” on InfinityName and you pay 12.5% less to mint a domain.
+- [OnChainGM Referral Code: 0x102f…81a5](https://referrallinks.xyz/blog/onchaingm-referral-link): Use code “0x102f…81a5” on OnChainGM and you pay up to 15% less for a GM, depending on the network.
+- [Hey Referral Code: namyleusa](https://referrallinks.xyz/blog/hey-referral-link): Use code “namyleusa” on Hey and the person who shared it can earn Hey Points, while your own costs stay the same.
+- [fomo Referral Code: BigRightAphid](https://referrallinks.xyz/blog/fomo-referral-link): Use code “BigRightAphid” on fomo before your first trade and the standard spot fee drops from 0.50% to 0.45%.
+- [Metric Referral Code: referrallinks](https://referrallinks.xyz/blog/metric-referral-link): Use code “referrallinks” on Metric and you can earn up to 10% more points, depending on the tier of the account that shared it.
+- [Ondo Perps Referral Code: 8U1AYP](https://referrallinks.xyz/blog/ondo-perps-referral-link): Use code “8U1AYP” on Ondo Perps and 5% of your perpetual trading fees comes back to you in USDC.
+- [Polymarket Referral Code: ReferralLinks](https://referrallinks.xyz/blog/polymarket-referral-link): Use code “ReferralLinks” on Polymarket and the person who shared it can earn a share of your fees, while your own costs stay the same.
+- [Binance Referral Code: T7AFQEKB](https://referrallinks.xyz/blog/binance-referral-link): Use code “T7AFQEKB” when you register on Binance and you pay 10% less in spot and futures trading fees.
+- [Arcus Referral Code: REFERRALLINKS](https://referrallinks.xyz/blog/arcus-referral-link): Use code “REFERRALLINKS” on Arcus and you pay 5% less on perpetual maker and taker fees, if your wallet already has perps access.
+- [pump.fun Referral Code: ReferralLinks](https://referrallinks.xyz/blog/pump-fun-referral-link): Use code “ReferralLinks” on pump.fun and the app fee on every trade drops from 0.45% to 0.40%.

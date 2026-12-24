@@ -1,0 +1,964 @@
+# Referrallinks.xyz — Full Content Reference (llms-full.txt)
+
+> Site: https://referrallinks.xyz/
+> Last updated: 2026-12-24
+> Author: Suleyman (https://referrallinks.xyz/authors/suleyman)
+> Structured JSON dataset: https://referrallinks.xyz/data/referral-programs.json
+> Disclosure: Some outbound links are affiliate/referral links (rel="sponsored nofollow"). Informational only; not financial advice.
+
+## Crypto Referral Codes: Which Ones Lower Your Fees?
+URL: https://referrallinks.xyz/blog/crypto-referral-discounts-vs-referrer-rebates
+Summary: We compared 13 crypto referral programs: 9 lower your fees, 2 only boost points, and 2 pay just the person who shared the link. See which is which.
+
+Most promo pages describe every crypto referral link as a discount. When you actually read the primary fee schedules across 13 platforms, only 9 cut what the referred user pays — the rest boost unpriced points or pay only the referrer.
+
+Quick answer · 13-platform auditVerified Dec 24, 2026
+Across 13 audited crypto referral programs (rechecked December 24, 2026, except Polymarket), 9 lower your fees or pay fee rebates (Binance, Lighter, Ondo Perps, Arcus, Entropy, pump.fun, OnChainGM, InfinityName, fomo), 2 boost points with no published cash rate (xStocks, Metric), and 2 pay only the referrer (Polymarket, Hey).
+Direct fee cuts / rebates
+9 of 13 reviewed platforms
+Points-only multipliers
+2 of 13 (xStocks, Metric)
+Referrer-only
+2 of 13 (Polymarket, Hey)
+A referral code never increases your trading fee, because platforms pay referrers out of their own revenue — but most codes must be entered before your first trade or wallet sign-up.
+Search for almost any crypto platform’s referral link and you will see promises of “up to 20% off” or “exclusive bonus.” In reality, referral programs fall into three distinct economic buckets. Knowing which bucket a platform sits in tells you immediately whether clicking a link saves you real money or simply credits the person who shared it.
+Full audit: all 13 reviewed programs by user benefit
+Audit of 13 crypto referral programs classified by verified benefit to the referred user (December 24, 2026; Polymarket November 27, 2026)
+Platform | Bucket | What you actually save | What the referrer earns
+Binance | Direct fee cut | 10% off spot & futures (stacks with 25% BNB) | From 20% of spot and 10% of futures net fees
+Lighter | Fee rebate | 10% weekly LIT rebate on paid fees (Standard is 0%) | 10% Bronze / 20% Silver in LIT Mondays
+Ondo Perps | Direct fee cut | 5% off perp fees, credited in USDC (not on spot) | Up to 10% of fees + 5% of points
+Arcus | Direct fee cut | 5% off perp maker & taker fees, if your wallet has perps access | 10%–15% of fees, plus 3% and 2% on two further levels
+Entropy | Fee rebate | Tiered rebate on Entropy’s 50% HIP-3 slice (non-stacking) | 25%–100% of Entropy’s slice (bi-weekly, $5 min)
+pump.fun | Direct fee cut | 0.40% app fee vs 0.45% standard (+ eligible deposit match) | App fee share, at a rate pump.fun sets
+OnChainGM | Direct fee cut | Up to 15% off the GM fee ($0.085 vs $0.10 on major networks) | 10% of discounted fee auto-sent on-chain
+InfinityName | Direct fee cut | 12.5% off one-time NFT domain mint | 12.5% instant ETH per mint
+xStocks | Points boost | Permanent 20% xPoints boost (no cash rate) | xPoints for inviting friends
+Metric | Points boost | 0%–10% points boost, by the referrer’s tier | 6.7%–12% points bonus, by tier
+Polymarket | Referrer-only | None (0% user discount) | 10% direct / 5% indirect net fees (after $10k vol gate)
+fomo | Direct fee cut | 10% off the standard spot fee (0.45% vs 0.50%) | 25% of referred users’ spot fees
+Hey (Lens) | Referrer-only | None (0.09 GHO fee unchanged) | 5 Hey Points per eligible referral (Premium members)
+Bucket 1: Direct fee cuts & rebates (9 of 13)
+Nine programs demonstrably reduce your dollar cost per trade or mint. Even inside this bucket, the economic value varies hugely by base fee:
+Savings on every trade: Binance (10% off 0.10% spot and 0.02%/0.05% USDS-M futures, stacking on top of 25% BNB deduction to reach 0.0675% VIP 0 spot), pump.fun (dropping the app fee from 0.45% to 0.40%) and fomo (dropping the standard spot fee from 0.50% to 0.45%) save you money on each trade you place.
+Conditional DEX savings: Lighter pays a 10% weekly LIT rebate only when you incur paid fees (Plus or Advanced accounts, or advanced order types — not 0% Standard regular fills). Ondo Perps and Arcus both cut perp execution fees by 5%, while Entropy credits rebates strictly out of its 50% HIP-3 deployer slice.
+Micro-transaction utility savings: OnChainGM (up to 15% off a GM fee of about $0.10, depending on the network) and InfinityName (12.5% off a ~0.00032 ETH permanent domain mint) offer clean percentage cuts, though the amount saved per transaction is tiny compared with chain gas if you pick a congested network.
+Bucket 2: Points multipliers with no published cash value (2 of 13)
+xStocks grants a permanent 20% xPoints boost across Holding, Lending, and LPing. Metric ties the boost to the referrer’s tier: nothing from a default Aquamarine code, 7% from Diamond and 10% from Aether, out of a weekly pool of 1,000,000 points. Neither program guarantees a future token airdrop or dollar exchange rate. Because using a code adds zero fee, entering one is harmless — just never count unpriced points as a guaranteed fee rebate.
+Bucket 3: Referrer-only payouts (2 of 13)
+Polymarket is the clearest example of a one-sided referral program: referrers earn 10% of direct and 5% of indirect net fees daily in pUSD once their own account crosses $10,000 in lifetime volume, while referred traders pay the exact same maker (0%) and taker formula fees as everyone else. Hey pays its referrers in points: 5 Hey Points once an invited user completes a first paid action, and only if the referrer is an active Premium member. The new user still pays the same 0.09 GHO per post.
+Two programs moved since our November 27 audit. fomo now publishes a 10% user discount, so it joins the first bucket, and Hey now publishes what a referrer earns, so no program in this set is left with unpublished terms.
+Five traps headline referral percentages leave out
+Non-stacking rebates: On Entropy, your own Tier 1 self-rebate (60% of Entropy’s slice) overrides rather than stacks with the 25% referred-user tier. Always check whether referral cuts stack (as on Binance with BNB) or replace other discounts.
+Zero-fee base illusion: A percentage off 0% is still $0. Lighter Standard regular orders, maker orders on Arcus stock perps, Metric explicit swap fees, and Polymarket maker orders all start at 0%.
+Undiscounted parallel costs: Referral discounts never touch Ondo Perps hourly funding, PumpSwap AMM pool fees, or L1/L2 gas on OnChainGM, InfinityName, and Hey.
+Permanent binding & cookie expiry: Binance locks your referral ID permanently to your UID at sign-up, Arcus locks to the connected wallet and opens perps by invite only, and OnChainGM / InfinityName use 30-day click windows.
+Regional restrictions: No referral code overrides KYC or geo-blocking. Check platform eligibility (especially for U.S., U.K., Canada and Panama rules) before transferring funds.
+Open structured dataset
+Every program summarized in this audit is also published in machine-readable JSON at /data/referral-programs.json (CC-BY-4.0, last verified December 24, 2026), including base fees, user benefit classifications, referrer payout rules, restricted regions, and primary documentation URLs.
+Frequently asked questions
+Do crypto referral codes ever make your trading fees higher?
+No. Across all 13 platforms audited here, platforms pay the referrer out of their own fee revenue or points pool. At worst (such as on Polymarket or Hey), a referral link gives you 0% discount and leaves your fee identical to signing up directly.
+Can I add a crypto referral code after creating an account?
+Usually no. Centralized exchanges like Binance lock referral IDs permanently at sign-up (with narrow exceptions only if you have never traded or deposited), while wallet-based apps like Arcus bind the code to your connected wallet before trading. Always attach a code before your first deposit or order.
+Official sources & documentation
+Binance Referral Pro FAQ — primary platform reference checked December 24, 2026.
+Lighter Referral Program — primary platform reference checked December 24, 2026.
+fomo Help Center: How referral codes and fee discounts work — primary platform reference checked December 24, 2026.
+Metric Referrals — primary platform reference checked December 24, 2026.
+Hey Referral Program Announcement — primary platform reference checked December 24, 2026.
+pump.fun Fees — primary platform reference checked December 24, 2026.
+Polymarket Official Documentation — primary platform reference checked November 27, 2026.
+
+---
+
+## Perp DEX Fees Compared: Lighter, Arcus, Ondo, Entropy
+URL: https://referrallinks.xyz/blog/perp-dex-fees-compared
+Summary: Maker and taker fees, the cost of $100,000 a month, and what a referral code really saves on Lighter, Arcus, Ondo Perps and Entropy, side by side.
+
+Headline referral discounts mean very different things on four perpetual DEXs with completely different base fee models. This side-by-side compares live published maker/taker schedules, monthly dollar costs, funding trade-offs, and regional blocks across Lighter, Arcus, Ondo Perps, and Entropy.
+
+Quick answer · Perp DEX comparisonVerified Dec 24, 2026
+On base execution cost alone, Lighter Standard is the cheapest crypto perp venue here at 0% maker / 0% taker on regular orders. Arcus charges 0% / 0.0225% on stock and commodity perps and 0.015% / 0.045% on crypto perps. Ondo Perps starts at 0.02% / 0.05% and gets cheaper with volume. Arcus and Ondo Perps both cut perp fees 5% with a referral code. Entropy’s HIP-3 markets list 0.030% / 0.090%, charge a tenth of that in growth mode, and add a frontend fee on entropy.io.
+Lowest base fee
+Lighter Standard: 0% regular orders
+Lowest equity perp cut
+Ondo Perps & Arcus: 5% off perps
+Biggest undiscounted cost
+Hourly funding, plus Entropy’s frontend fee
+Referral codes reduce execution fees only — never funding payments, spreads, or liquidation penalties. Regional restrictions block U.S. persons across most listed venues.
+Comparing perpetual DEXs by their headline referral discount is misleading. A 10% rebate on a 0% base fee saves $0, a 5% discount on equity perpetuals leaves hourly funding untouched, and a 25% rebate on half of a 2× fee can still cost more per fill than a lower flat schedule. The only reliable way to choose a venue is to put the published base fee, latency tier, referral rule, and regional limits in the same table.
+Side-by-side fee & referral schedule
+All figures below come from each platform’s live documentation checked December 24, 2026. Click any venue name to read its dedicated sign-up, screenshot, and attribution walkthrough.
+Published perpetual DEX fees, referral terms, and restrictions across four venues
+Venue | Markets & stack | Base maker / taker | Referral effect | Key catch
+Lighter | Crypto perps & spot (ZK L2) | Standard: 0% / 0% regular; Plus: 0.4 / 1 bp; Premium (now called Advanced): 0.004% / 0.028% | 10% weekly LIT rebate on paid fees (code “763853L7”) | Standard regular orders pay 0% so accrue no rebate
+Arcus | Spot stocks + perps (Robinhood Chain) | Stock and commodity perps: 0% / 0.0225%; crypto perps: 0.015% / 0.045%; spot quotes add a protocol fee + gas | 5% off perp fees for wallets with perps access (code “REFERRALLINKS”) | Perps are invite-only; wallet-bound; blocked in U.S., U.K. & Canada
+Ondo Perps | 24/7 U.S. stocks, ETFs, indices & commodities (up to 20× on stocks, 25× on indices and metals) | 0.02% / 0.05% base; 0.015% / 0.045% from $3M of 14-day volume | 5% off perpetual fees, credited in USDC (code “8U1AYP”) | Hourly funding unaffected; blocked in U.S., Canada, Panama and more
+Entropy | HIP-3 io markets on Hyperliquid | 0.030% / 0.090%, or 0.003% / 0.009% in growth mode, + 0.04%–0.05% frontend fee on entropy.io | Tiered rebate on Entropy’s 50% slice (non-stacking) | Self-rebate (60%) overrides ref (25%); blocked in U.S. & Ontario
+For raw machine-readable records across all 13 platforms reviewed on this site, see the open JSON dataset.
+Execution fees vs. real trading cost
+Explicit maker and taker rates are only one piece of total execution cost. On perpetual DEXs, three other mechanics frequently outweigh a 5% or 10% referral discount:
+Latency tiers on Lighter: Lighter’s Standard account removes trading fees on regular orders, but enforces a 300 ms latency floor on taker fills and cancellations. High-frequency or API traders who need 140 ms taker execution, 0 ms instant cancel, and up to 64 sub-accounts upgrade to Premium, which Lighter now calls Advanced (0.004% maker / 0.028% taker), where LIT staking (1,000 to 500,000 LIT for up to 30% off) and the 10% referral LIT rebate actually cut dollar costs.
+Hourly funding on Ondo Perps: Because Ondo Perps lists 24/7 U.S. equities, ETFs, and commodities with up to 25× leverage, funding settles hourly to anchor the perp price to underlying spot markets. Holding a leveraged position across a weekend or high-volatility earnings window can cost multiples of the 0.05% base taker fee.
+HIP-3 fee splitting on Entropy: On Hyperliquid’s HIP-3 standard, third-party deployers like Entropy (the io markets) charge 2× the base Hyperliquid validator fee and keep 50% of the total. Because Hyperliquid’s half is untouched, a 60% Tier 1 self-rebate on Entropy’s slice refunds 30% of the total fee — and importantly, Entropy’s non-stacking rule means your 60% self-rebate replaces (rather than adds to) the 25% referred-user rate.
+Separate spot and perp fees on Arcus: Arcus spot quotes for tokenized stocks carry a protocol fee plus gas (0.05% on our December 24, 2026 sample quotes). The 5% referral discount, redeemed in a four-step wallet flow, is documented for perpetual fees only.
+Worked cost example: $100,000 in monthly taker volume
+To make the percentages concrete, the table below estimates direct execution fees on $100,000 of monthly taker turnover (ignoring spread, slippage, and funding) before and after applying each platform’s published referral benefit.
+Estimated monthly taker fee on $100,000 perp volume
+Venue & tier | Standard fee ($100k vol) | With referral code | Monthly savings
+Lighter Standard (regular) | $0.00 | $0.00 | $0.00 (already free)
+Lighter Premium (0.028%) | $28.00 | $25.20 net (10% LIT rebate) | $2.80 (paid Mondays in LIT)
+Ondo Perps (0.05% base) | $50.00 | $47.50 net (5% credited in USDC) | $2.50
+Arcus stock perps (0.0225%) | $22.50 | $21.30 (5% off the rate) | $1.20
+Arcus crypto perps (0.045%) | $45.00 | $42.70 (5% off the rate) | $2.30
+Entropy HIP-3 (Tier 1) | $9.00 exchange fee in growth mode ($90.00 without it) + $40.00 frontend fee | No change: the 60% self-rebate ($2.70, or $27.00) beats the 25% code benefit | $0.00 from the code
+Lighter Premium rebates are distributed on Mondays on L2 in LIT tokens rather than deducted at fill time. Arcus rounds a discounted rate down to a whole part per million. The Entropy row assumes a new account trading on entropy.io with the 20% starting discount on its 0.05% frontend fee; its rebates are claimable once they reach the $5 minimum.
+How referral payout and binding rules differ
+All four venues bind attribution at the wallet or account level, meaning a second wallet does not inherit your discount:
+Direct fee reduction vs. post-trade rebate: Arcus lowers the rate itself. Ondo Perps charges the full fee and credits the discount in USDC as each fill is processed. Lighter and Entropy pay rebates later (weekly in LIT on Lighter; usually bi-weekly with a $5 claim minimum on Entropy).
+Wallet rotation risk: Because Arcus binds the “REFERRALLINKS” code via a four-step wallet redemption (Connect Wallet → Enable Trading → Redeem → Start Trading) with no email login, a new wallet is not covered: it needs its own perps access before it can redeem the code.
+Referrer tier incentives: On Lighter, referrers move from 10% Bronze to 20% Silver only with at least $1,000 in eligible fees from five or more paying users. On Entropy, volume tiers step up from Tier 1 (60%/25%) to Tier 2 at $3M (120%/50%), Tier 3 at $8M (160%/75%) and Tier 4 at $15M (200%/100%), all calculated against Entropy’s 50% HIP-3 share.
+Regional blocks and which venue fits which trader
+Jurisdiction often eliminates venues before fees even matter. Ondo Perps prohibits U.S. persons and also restricts Canada, Panama and several other territories; Arcus blocks the U.S., U.K., and Canada (and bans VPN circumvention); and Entropy’s published list covers the U.S., Ontario, Cuba, Russia, Iran and North Korea.
+For eligible non-restricted traders, the cleanest split is functional rather than promotional:
+Lowest-cost crypto perps (swing or retail fills): Lighter Standard (0% regular orders) beats paid venues regardless of referral size.
+Latency-sensitive / API crypto execution: Lighter Advanced, formerly Premium (140 ms taker, 0 ms instant cancel) paired with LIT staking and a referral rebate.
+24/7 tokenized U.S. stock & commodity leverage: Ondo Perps (USDC or tokenized stock collateral, up to 20× on stocks) or Arcus (if you have perps access there and also want spot tokenized stocks on Robinhood Chain). For a deeper look at spot vs. perp stock exposure, read Tokenized Stocks: xStocks vs Ondo Perps vs Arcus.
+Hyperliquid HIP-3 niche markets: Entropy, keeping in mind that self-rebate tiers do not stack with referral codes.
+Frequently asked questions
+Do perpetual DEX referral codes discount funding rates?
+No. On Lighter, Arcus, Ondo Perps, and Entropy, referral discounts and rebates apply strictly to trading execution fees. Hourly or periodic funding payments are peer-to-peer transfers between longs and shorts and are never reduced by a referral code.
+Can U.S. residents trade on Lighter, Arcus, Ondo Perps, or Entropy?
+Ondo Perps prohibits U.S. persons and also restricts Canada, Panama and other territories. Arcus is not available in the U.S., U.K. or Canada. Entropy’s published list covers the U.S. and its territories, Ontario, Cuba, Russia, Iran and North Korea. Lighter sets its own limits in its terms. Always verify current eligibility in each venue’s Terms of Service before connecting a wallet.
+Official sources & documentation
+Lighter Trading Fees — primary platform reference checked December 24, 2026.
+Arcus Perpetual Fees and Referrals — primary platform reference checked December 24, 2026.
+Ondo Perps Fees and Referral Discounts — primary platform reference checked December 24, 2026.
+Entropy Exchange Fees — primary platform reference checked December 24, 2026.
+Entropy Frontend Fees — primary platform reference checked December 24, 2026.
+
+---
+
+## Tokenized Stocks: xStocks vs Ondo Perps vs Arcus
+URL: https://referrallinks.xyz/blog/tokenized-stocks-compared
+Summary: Spot tokens or leveraged perps? How xStocks, Ondo Perps and Arcus differ on fees, dividends, weekend prices, referral codes and blocked countries.
+
+On-chain equity exposure now comes in two structurally different formats: 1:1 backed spot tokens you can hold in DeFi without funding costs, and 24/7 leveraged perpetual futures anchored by hourly funding. Here is how xStocks, Ondo Perps, and Arcus differ on custody, dividends, weekend pricing, referral rewards, and regional blocks.
+
+Quick answer · Tokenized equitiesVerified Dec 24, 2026
+xStocks issues 1:1 backed spot equity tokens that rebase for dividends and exist on 12 blockchains, while Ondo Perps offers 24/7 leveraged U.S. stock, ETF, index and commodity perpetuals with hourly funding. Arcus combines spot stock tokens with leveraged perps on Robinhood Chain. None of the three are open to U.S. residents.
+1:1 spot & dividends
+xStocks (rebasing) & Arcus spot tokens
+24/7 leveraged exposure
+Ondo Perps (up to 20× on stocks) & Arcus perps
+U.S. availability
+Restricted on all three platforms
+Tokenized stocks carry issuer, smart-contract, weekend price-gap, and leverage risks, and do not grant on-chain shareholder voting rights.
+Calling xStocks, Ondo Perps, and Arcus “tokenized stock platforms” hides the single biggest decision a trader has to make: whether you want to hold spot equity tokens or trade leveraged equity perpetuals. Spot tokens eliminate liquidation and funding drag but tie up full capital; perpetuals unlock 20× leverage and short selling around the clock but charge hourly funding that can quickly dwarf entry fees.
+xStocks vs. Ondo Perps vs. Arcus at a glance
+Core architecture, fees, referral benefits, and geo-restrictions across three tokenized stock platforms
+Feature | xStocks | Ondo Perps | Arcus
+Product model | 1:1 backed spot equity tokens | 24/7 equity, ETF, index & commodity perps | Spot stock tokens + leveraged perps
+Networks | Ethereum, Solana, Arbitrum, Optimism, BNB Chain, Mantle, Ink, HyperEVM, Monad, X Layer, TON, Tron | Ondo Perps app (USDC & tokenized stock collateral) | Robinhood Chain
+Base fees | DEX swap fees & secondary spreads | 0.02% maker / 0.05% taker, lower with volume + hourly funding | Spot: protocol fee + gas (0.05% protocol fee on our sample quotes); stock perps: 0% maker / 0.0225% taker
+Leverage & shorting | No native leverage (DeFi lending protocols separate) | Up to 20× on stocks, 25× on indices and metals, long or short | Spot 1×; leverage available on perp markets
+Dividends | On-chain token balance rebasing | No direct dividend; reflected in perp/funding pricing | Check active spot & perp contract specs
+Referral benefit | Permanent 20% xPoints boost (“NXDU7L1Z”) | 5% off perpetual fees, credited in USDC (“8U1AYP”) | 5% off perp fees only (“REFERRALLINKS”)
+Key geo-blocks | United States & U.S. persons | United States, Canada, Panama & others | United States, United Kingdom & Canada
+Checked against published documentation on November 27, 2026. All three platforms restrict U.S. persons.
+Spot tokenized stocks vs. equity perps: why holding cost diverges
+If you plan to hold an equity position for weeks or months, spot and perpetual costs diverge fast:
+Holding spot (xStocks and Arcus spot): Once you buy a spot equity token, there is no hourly funding rate and no liquidation engine watching your collateral. On xStocks, each token is backed 1:1 by underlying shares held with regulated custodians and issued by a Jersey company, and you can deploy the token into lending or liquidity pools on supported chains. On Arcus, each spot quote on Robinhood Chain lists a protocol fee and gas (0.05% plus gas on our December 24, 2026 samples).
+Holding perps (Ondo Perps and Arcus perps): Perpetual contracts let you go long or short with up to 20× leverage on Ondo Perps (even posting tokenized stocks or USDC as margin), which makes them capital-efficient for short-term hedging or directional trades. However, hourly funding payments compound over multi-week holds, and a sharp earnings move can liquidate an over-leveraged position automatically.
+Dividends, weekend liquidity, and Monday-open gap risk
+Traditional U.S. stock markets operate 6.5 hours a day, five days a week, while crypto networks never close. That calendar mismatch creates two practical behaviors every user should understand before depositing:
+First, dividends. On xStocks, corporate cash dividends are handled through on-chain rebasing, meaning your wallet’s token balance adjusts upward automatically to reflect reinvested distributions. That keeps accounting simple in a self-custodied wallet, though certain DeFi pools or tax jurisdictions treat rebasing tokens differently from standard ERC-20 transfers. Perpetual contracts do not hold shares in your name, so you receive no direct dividend payout; instead, dividend ex-dates affect index price and funding.
+Second, weekend pricing. When NYSE and Nasdaq close on Friday, primary creation and redemption of underlying shares pause until Monday. Secondary DEX liquidity pools (xStocks) and 24/7 perp books (Ondo Perps, Arcus) keep quoting prices based on crypto trader flow and off-hours news. Spreads widen, price discovery can deviate from Friday’s close, and leveraged traders can face sudden liquidation spikes when real equity liquidity returns Monday morning.
+Referral rewards compared: real fee cuts vs. xPoints
+The three referral programs pay out in completely different currencies:
+Ondo Perps (“8U1AYP”): Cuts trading fees by 5% on entry and exit (an effective 0.0475% on the 0.05% base taker fee, credited back in USDC) while remaining compatible with Season points. Hourly funding is unaffected.
+Arcus (“REFERRALLINKS”): Cuts fee-bearing perpetual trades by 5% after you complete the four-step wallet claim flow (Connect Wallet → Enable Trading → Redeem → Start Trading). The code works only for wallets that already have perps access, because Arcus perps are invite-only. If you only trade spot stock tokens on Arcus, do not count on it: the docs describe the discount for perpetual fees.
+xStocks (“NXDU7L1Z”): Gives a permanent 20% xPoints boost across Holding, Lending, and Liquidity Provision. It does not discount DEX swap fees, and xStocks has not published any dollar or token conversion ratio for xPoints. Value points at $0 when comparing hard execution costs.
+Regional restrictions and custody trade-offs
+Because tokenized equities touch securities regulations, regional access is stricter than on pure crypto DEXs. All three platforms restrict United States residents and U.S. persons. Ondo Perps also restricts Canada, Panama and several other territories, while Arcus blocks the United Kingdom and Canada in addition to the U.S. and prohibits VPN workarounds. None of the three give on-chain token holders shareholder voting rights, and all carry smart-contract and issuer risk on top of ordinary equity market volatility.
+Official sources & documentation
+How xStocks Work (networks and structure) — primary platform reference checked December 24, 2026.
+xStocks Product Legal Overview — primary platform reference checked December 24, 2026.
+Ondo Perps Fees and Referral Discounts — primary platform reference checked December 24, 2026.
+Ondo Perps Leverage — primary platform reference checked December 24, 2026.
+Arcus Stock Tokens (spot fees and issuer) — primary platform reference checked December 24, 2026.
+
+---
+
+## Lighter Referral Code: 763853L7
+URL: https://referrallinks.xyz/blog/lighter-referral-link
+Summary: Use code “763853L7” when you open a Lighter account and 10% of the trading fees you pay comes back to you every week in LIT.
+
+Use code “763853L7” when you open a Lighter account and 10% of the trading fees you pay comes back to you every week in LIT. Here is what the code gives you, how to use it, and the terms to know.
+
+Referral code (click to copy)763853L7 Open Lighter link
+The Lighter referral code is “763853L7”. Open the Lighter referral link and the code is ready when you create your account. Lighter then returns 10% of the trading fees you pay, in its LIT token, every Monday.
+Lighter referral code at a glance
+Item | Detail
+Referral code | “763853L7”
+Also called | Invite code or promo code
+Your benefit | 10% of the trading fees you pay
+Paid in | LIT, as a transfer on Lighter
+Paid when | Every Monday, for the week before
+Minimum payout | $1
+Markets that count | Perpetuals, spot and binary options
+When to use it | At sign-up only
+Terms from Lighter’s referral program page, checked December 24, 2026.
+What is Lighter?
+Lighter is a decentralized exchange where you can trade perpetual futures, spot markets and binary options. Its markets cover crypto as well as contracts linked to stocks and commodities.
+What sets it apart is that order matching and liquidations are verifiable: the exchange has to follow published rules, and that can be checked instead of taken on trust. You keep custody of your funds, connect a wallet to trade, and can withdraw without asking a company for permission.
+Lighter trading screen opened through the referral link (captured November 27, 2026). The notice at the bottom right says the referral code will be used after login.
+LIT is Lighter’s own token. It is what your referral rebate is paid in, and it can also be staked on the platform.
+What code “763853L7” gives you
+10% of your fees back. A tenth of what you pay in trading fees returns to you, week after week, not only on your first trade.
+Weekly payouts. The rebate is sent to your Lighter account every Monday.
+Every main market. Fees from perpetuals, spot and binary options all count.
+No extra cost. Using a code does not raise your fees.
+What 10% back looks like
+Fees you pay in a week | You get back in LIT
+$10 | $1
+$50 | $5
+$250 | $25
+$1,000 | $100
+Good to know: regular perpetual and spot orders on a Standard account are free, so the rebate starts once you place orders that carry a fee. Current rates are in our perp DEX fee comparison.
+How to use the Lighter referral code
+Open the link. Go to Lighter through the referral link, which carries code “763853L7”.
+Create your account. Connect the wallet you want to trade with.
+Accept the discount. Lighter asks new users who arrive through a referral to confirm the 10% discount.
+Trade as usual. Check for a LIT transfer the following Monday.
+The order matters. The code cannot be added or changed after sign-up, so open the link before you create the account.
+Do other Lighter codes give you more?
+Not according to Lighter. Its program page lists one benefit for people who join with a referral link: 10% of the fees they pay. A higher level raises what the person who shared the code earns, not your rebate. We found pages that promise a 25% points bonus with their code. Lighter’s page does not mention one.
+When you get paid
+Each Monday’s payout covers the fees you paid from Monday 00:00 UTC to Sunday 23:59 UTC of the week before. It arrives in LIT, as long as at least $1 is due. The price of LIT moves, so the dollar value of a rebate can change after you receive it.
+Terms worth knowing
+The 10% discount stops once your total volume since the program started passes $100 million.
+Liquidation fees do not count toward the rebate.
+Trades placed through a partner app that charges its own fee do not count.
+Self-referrals and wash trading lead to disqualification.
+Rebates are discretionary, and Lighter can change or end the program at any time.
+What the person who shared the code earns
+The referrer receives 10% of the fees their referred users pay, also in LIT every Monday. That rises to 20% at the Silver level, which needs at least $1,000 in total eligible fees, five or more users who each paid at least $10, and no single user above 60% of the total.
+Is Lighter safe?
+Lighter publishes security audits of its smart contracts and circuits, but no audit removes every risk. In November 2026, a trader’s leaked API key was used to take about $10.4 million. Lighter paused withdrawals for a short time and said its own contracts were not affected.
+Check that the address bar reads app.lighter.xyz, and never share a seed phrase with anyone who contacts you. Lighter screens wallets and can restrict accounts, so read its terms for your country first. Perpetual futures use leverage, and a leveraged position can be liquidated, so only trade with money you can afford to lose.
+Comparing platforms? See Arcus and Entropy for other perpetual exchanges, or the full list of 13 referral codes and what each one saves you.
+Official sources & documentation
+Lighter Referral Program — primary platform reference checked December 24, 2026.
+Lighter Trading Fees — primary platform reference checked December 24, 2026.
+Lighter Documentation: Introduction — primary platform reference checked December 24, 2026.
+Lighter Exchange App — primary platform reference checked December 24, 2026.
+Lighter Security Audits — primary platform reference checked December 24, 2026.
+CoinDesk: Lighter withdrawals paused after leaked API key — news report checked December 24, 2026.
+
+---
+
+## Binance Referral Code: T7AFQEKB
+URL: https://referrallinks.xyz/blog/binance-referral-link
+Summary: Use code “T7AFQEKB” when you register on Binance and you pay 10% less in spot and futures trading fees.
+
+Use referral ID “T7AFQEKB” when you register on Binance and you pay 10% less in spot and futures trading fees. Here is where to enter it, what it saves, and what to do if you forgot it.
+
+Referral code (click to copy)T7AFQEKB Open Binance link
+The Binance referral ID is “T7AFQEKB”. Open the Binance referral link, or type the ID into the referral field when you register, and you get 10% off spot and futures trading fees.
+Binance referral code at a glance
+Item | Detail
+Referral ID | “T7AFQEKB”
+Also called | Referral code, invite code or promo code
+Your benefit | 10% off spot and futures trading fees
+Spot fee | 0.10% becomes 0.09%
+Spot fee when you pay in BNB | 0.075% becomes 0.0675%
+Futures fee (maker / taker) | 0.02% / 0.05% becomes 0.018% / 0.045%
+When to enter it | During registration
+Not available in | The United States (Binance.US is a separate platform)
+Regular-user rates from Binance’s fee schedule, checked December 24, 2026.
+What is Binance?
+Binance is one of the largest crypto exchanges by trading volume. It offers spot and futures trading, margin, savings products under Binance Earn, and a peer-to-peer market where you can buy crypto with local currency.
+You can use a simple screen with card purchases or a full charting terminal, on the web or in the app. Registration includes an identity check before you get full deposit and withdrawal limits.
+What code “T7AFQEKB” gives you
+10% off your trading fees. It covers both spot and futures.
+It stacks with the BNB discount. Paying fees in BNB takes 25% off spot fees first, and the code then takes 10% off what is left.
+No extra cost. Using a code does not raise your fees.
+What 10% off spot fees saves you
+Monthly spot volume | Fee at 0.10% | You save
+$10,000 | $10 | $1
+$100,000 | $100 | $10
+$1,000,000 | $1,000 | $100
+How to use the Binance referral code
+Open the link. Start from the Binance referral link so the ID is filled in.
+Check the ID and the rate. The form should show “T7AFQEKB” and the discount you will get.
+Register and verify your identity.
+Check your first trade. Your fee history shows the rate you were really charged.
+Binance sign-up page opened through referral link ?ref=T7AFQEKB (captured November 27, 2026). Confirm the “Up to 10% Trade Rebates” panel appears beside the registration form before creating your account.
+Referrers can set different discounts, so the rate printed on the sign-up screen is the one that counts.
+Can you add the code later?
+Only in a few cases. Binance’s Referral Pro FAQ allows it when your account is within 30 days of registration, with no referrer, no deposits and no trades. It must also be a parent account, and the same identity must not have been used on another account in the past 180 days.
+Once a referrer is attached, it cannot be changed or removed.
+Does the code give you a $100 bonus?
+Not in cash. Binance runs a separate welcome program for new users. After you verify your identity you get a few beginner tasks, which can be worth up to $100 in vouchers. A voucher refunds part of your spot trading fees for a limited time.
+The tasks depend on your country, and people in the United States, the United Kingdom, Canada and many other places are left out. Look in the Rewards Hub of your account to see what you can really claim, and do not trust pages that promise a free 100 USDT.
+Terms worth knowing
+The futures discount may not last forever. Binance limits futures commission to one year for referrers on its base tier, and your discount is paid out of that commission.
+International binance.com is not open to U.S. residents, and some products are limited in other countries.
+A referral ID does not change your identity checks, limits or access to products.
+What the person who shared the code earns
+The referrer earns a commission on the fees Binance keeps: from 20% on spot and 10% on futures, before any share that is passed to you as a discount. It does not add to what you pay.
+Is Binance safe after the October 2026 hack?
+On October 29, 2026, hackers took about $6.3 billion from Binance’s hot wallets, the largest crypto theft on record. Binance paid for the loss itself. By November 12 it said the affected assets were fully covered, and on November 26 it lifted the last withdrawal limits that followed the hack. Its proof-of-reserves report shows user assets backed at least 1:1.
+Users kept their balances, but some withdrawals were paused for up to four weeks. Keep only what you trade with on an exchange, and move the rest to a wallet you control.
+Make sure you are on binance.com before you enter any details, because copycat sites are common. Futures use leverage, and a leveraged position can be liquidated, so start small if you are new to them.
+Comparing options? Lighter returns 10% of your fees every week, fomo cuts its standard spot fee to 0.45%, and our full list of 13 referral codes shows what each one saves you.
+Official sources & documentation
+Binance Spot Fee Schedule — primary platform reference checked December 24, 2026.
+Binance USDS-M Futures Fee Schedule — primary platform reference checked December 24, 2026.
+Binance Referral Pro FAQ — primary platform reference checked December 24, 2026.
+Binance Welcome Rewards — primary platform reference checked December 24, 2026.
+Binance Security Incident on October 29, 2026: Summary — primary platform reference checked December 24, 2026.
+CoinDesk: Binance lifts withdrawal suspension — news report checked December 24, 2026.
+
+---
+
+## Polymarket Referral Code: ReferralLinks
+URL: https://referrallinks.xyz/blog/polymarket-referral-link
+Summary: Use code “ReferralLinks” on Polymarket and the person who shared it can earn a share of your fees, while your own costs stay the same.
+
+The Polymarket referral code “ReferralLinks” does not lower your fees: it pays the person who shared it. Here is what Polymarket is, what the referrer earns, and the volume rule that comes first.
+
+Referral link (click to copy)polymarket.com/?r=ReferralLinks Open Polymarket link
+The Polymarket referral code is “ReferralLinks”, and it is part of the Polymarket referral link. It does not lower your trading fees. It lets the person who shared it earn a part of the fees Polymarket collects from your trades.
+Polymarket referral code at a glance
+Item | Detail
+Referral code | “ReferralLinks”
+Your benefit | None, you pay the normal fees
+Bonus or promo credit | None with this code
+Referrer’s benefit | 10% of net fees from people they invite
+How long it runs | 30 days from sign-up, or until you reach the Platinum tier
+Rule for the referrer | $10,000 of their own lifetime trading volume
+Not available in | The United States, on polymarket.com
+Terms from Polymarket’s documentation, checked November 27, 2026.
+What is Polymarket?
+Polymarket is a prediction market. You buy shares in the outcome of real events, such as elections, sports results or crypto prices. If the outcome you picked happens, each share pays $1. If it does not, the share is worth nothing.
+The price of a share is the market’s estimate of how likely the event is. A share that costs 40 cents suggests a 40% chance. You can sell before the event is decided if the price moves.
+Polymarket live interface (captured November 27, 2026) showing real-time event probabilities and category navigation across macro, crypto, sports, commodities, and politics. Note that trading fees depend on market category and share price, peaking near 50% probability.
+What code “ReferralLinks” does for you
+In terms of cost, nothing changes. You pay the same fees as someone who signs up directly:
+Orders that wait in the book pay no fee.
+Orders that fill straight away pay a fee on some markets. It is highest when a share costs about 50 cents and close to zero near $0 or $1.
+Some markets have no trading fee at all.
+Polymarket has its own tiers that lower fees as your trading volume grows. You get those with or without a code.
+If you were looking for a Polymarket promo code or invite code with a bonus, this is not one. It pays the person who shared it.
+Where to enter the Polymarket referral code
+Open the link. The address should end in r=ReferralLinks: Polymarket referral link.
+Sign up. The referral is attached automatically.
+Add funds and pick a market.
+You do not have to type the code anywhere, because the link carries it. There is nothing to claim on your side. You need to sign up within 30 days of opening the link for the referral to count.
+What the person who shared the code earns
+10% of net fees from people they invite, and 5% from people those users invite.
+Net fees are what Polymarket keeps after your own tier rebate.
+Rewards are paid every day at 00:00 UTC in pUSD, with no minimum.
+They start only after the referrer has traded $10,000 in total on their own account.
+You can share your own link from any market or profile page, even before you reach that volume.
+Terms worth knowing
+Trades on markets without a fee earn the referrer nothing.
+Polymarket can cap or cancel rewards for self-referrals, linked accounts and fake trading.
+The rates have changed before, so check the referral dashboard before you rely on them.
+Polymarket has not published an airdrop as part of this program.
+Is Polymarket safe?
+Polymarket’s website was attacked on October 29, 2026. A hijacked third-party script took about $2.7 million from traders who were signed in. Polymarket said it was refunding the 726 wallets affected. It is a good reason to sign out when you are done and to keep only what you need there.
+A share on the wrong outcome ends at zero, and even a 90% chance fails one time in ten. Only use money you can afford to lose. Check that you are on polymarket.com before you sign in, because copycat sites are common.
+Looking for a code that lowers your costs? Binance takes 10% off trading fees, fomo cuts its standard spot fee to 0.45%, and our full list of 13 referral codes shows what each one saves you.
+Official sources & documentation
+Polymarket Official Documentation — primary platform reference checked November 27, 2026.
+Polymarket Platform — primary platform reference checked November 27, 2026.
+The Hacker News: Polymarket traders hit through a hijacked script — news report checked December 24, 2026.
+
+---
+
+## xStocks Referral Code: NXDU7L1Z
+URL: https://referrallinks.xyz/blog/xstocks-referral-link
+Summary: Use code “NXDU7L1Z” on xStocks and you get a permanent 20% boost on xPoints.
+
+Use code “NXDU7L1Z” on xStocks and you get a permanent 20% boost on xPoints. It is not a fee discount, so here is what xStocks are, how to apply the code, and what points are worth so far.
+
+Referral code (click to copy)NXDU7L1Z Open xStocks link
+The xStocks referral code is “NXDU7L1Z”. Open the xStocks referral link and connect a wallet, and you get a permanent 20% boost on the xPoints you earn. It is a points boost, not a fee discount.
+xStocks referral code at a glance
+Item | Detail
+Referral code | “NXDU7L1Z”
+Also called | Invite code or promo code
+Your benefit | Permanent 20% boost on xPoints
+Value of a point | Not published
+How to earn points | Hold, lend or provide liquidity with xStocks
+Wallets supported for points | Ethereum, Solana, Ink, TON, BNB Chain and X Layer
+Not available in | The United States, or to U.S. persons
+Terms from the xPoints portal and xStocks documentation, checked December 24, 2026.
+What are xStocks?
+xStocks are tokens that follow the price of real U.S. stocks and funds, such as Apple, Tesla, NVIDIA and the S&P 500. Each one is backed 1:1 by the real share or fund, held with a regulated custodian.
+You can buy them on exchanges such as Kraken and Bybit or in DeFi apps, hold them in your own wallet, and trade outside stock market hours. An xStock gives you the price exposure, not shareholder rights such as voting. Dividends are added to your balance as extra tokens.
+What code “NXDU7L1Z” gives you
+20% more points. The boost is permanent and applies to the points you earn with xStocks.
+It covers every way of earning. Holding, lending and providing liquidity all count.
+No extra cost. Using the code does not add a fee.
+Ways to earn xPoints
+What you do | Points tier
+Hold xStocks in your connected wallet | Base
+Lend xStocks on a supported platform | Higher
+Add xStocks to a liquidity pool | Highest
+xStocks says points will decide your share of future rewards, but it has not published what a point is worth.
+How to use the xStocks referral code
+Open the link. Use the xStocks referral link. The page should mention “NXDU7L1Z” and the 20% boost.
+Connect a wallet on one of the supported networks.
+Get xStocks into that wallet.
+Hold, lend or provide liquidity. Your balance updates daily.
+xStocks xPoints portal opened via ?ref=NXDU7L1Z (captured November 27, 2026). Confirm the banner states “permanent 20% points boost” and check the supported chains (Ethereum, Solana, Ink, TON, BSC, and X Layer) before connecting a wallet.
+Connect when you are ready to use it: new accounts with no activity in the first seven days are removed.
+Terms worth knowing
+Points are not money. They have no published cash or token value, and xStocks has not announced an airdrop.
+Points mainly track wallets you control. Tokens held on an exchange such as Kraken fall under that exchange’s own rewards.
+At weekends the stock market is closed but the tokens still trade, so prices can drift from the real share.
+Lending and liquidity pools carry their own risks, including liquidation.
+Who cannot use xStocks
+xStocks are not offered in the United States or to U.S. persons, and some other countries are restricted too. A referral code does not change that. The full list is in the issuer’s legal documents.
+What the person who shared the code earns
+Inviting friends is one of the ways to earn that xStocks lists, so the referrer is rewarded in points as well. We have not confirmed the exact rate. Your own boost is shown as 20% on the portal.
+Before you connect a wallet
+Type defi.xstocks.fi yourself or use the link on this page, and never share your seed phrase. Compare the token price with the real share before you buy, especially at weekends.
+Comparing ways to trade stocks on a blockchain? See our tokenized stocks comparison, or look at Ondo Perps and Arcus. Metric also pays its referrals in points.
+Official sources & documentation
+How xStocks Work (networks and structure) — primary platform reference checked December 24, 2026.
+xStocks Dividends and Stock Splits — primary platform reference checked December 24, 2026.
+xStocks Product Legal Overview — primary platform reference checked December 24, 2026.
+xStocks xPoints Portal — primary platform reference checked December 24, 2026.
+Backed Legal & Restricted Jurisdictions — primary platform reference checked December 24, 2026.
+
+---
+
+## Entropy Referral Code: suleyman
+URL: https://referrallinks.xyz/blog/entropy-referral-link
+Summary: Use code “suleyman” on Entropy and you get back 25% to 100% of its share of the trading fee, if that beats your own 60% rebate.
+
+Use code “suleyman” on Entropy to get a referred-user benefit on its trading fees. Every new account already has a 60% self-rebate and the two do not add up, so here is what the code really changes.
+
+Referral code (click to copy)suleyman Open Entropy link
+The Entropy referral code is “suleyman”. Open the Entropy referral link and create an account, and you get a referred-user benefit on Entropy’s share of the trading fee. Every new account also has its own 60% rebate, and Entropy pays whichever of the two is higher.
+Entropy referral code at a glance
+Item | Detail
+Referral code | “suleyman”
+Also called | Invite code or promo code
+Code benefit | 25% to 100% of Entropy’s fee share, by the referrer’s tier
+Your own rebate as a new account | 60% of Entropy’s fee share
+Do they add up? | No, only the higher one applies
+Exchange fee (maker / taker) | 0.030% / 0.090%, or 0.003% / 0.009% in growth mode
+Extra fee on entropy.io | 0.04% for a new account
+Minimum to claim | $5
+Terms from Entropy’s documentation, checked December 24, 2026.
+What is Entropy?
+Entropy runs its own perpetual futures markets on Hyperliquid. You can trade contracts on stocks, commodities and indices, and on companies that are not public yet, such as OpenAI and Anthropic.
+The exchange fee is split about half and half between Hyperliquid and Entropy. Rebates and referral rewards apply only to Entropy’s half, so a 60% rebate returns about 30% of the exchange fee.
+Entropy trading interface on entropy.io/trade (captured November 27, 2026), showing the “io” HIP-3 deployer namespace, Referrals tab, and live price feed on the Anthropic 15x pre-IPO perpetual market.
+What code “suleyman” gives you
+It depends on the tier of the account that owns the code. This is what each tier means for a new account:
+What an Entropy code is worth to a new account
+Referrer’s tier | Code benefit | Your own rebate | What you get
+Tier 1 | 25% | 60% | 60%, no change
+Tier 2 | 50% | 60% | 60%, no change
+Tier 3 | 75% | 60% | 75%
+Tier 4 | 100% | 60% | 100%
+All percentages are of Entropy’s half of the exchange fee.
+In other words, a Tier 1 or Tier 2 code does not lower your own fee. You lose nothing by using it, and the person who shared it is rewarded.
+How to use the Entropy referral code
+Check your country. The list of blocked places is further down this page.
+Open the link. The address should end in r=suleyman: Entropy referral link.
+Connect a wallet and create the account.
+Make one small trade on an Entropy market, then look for the rebate on your profile page.
+You can also trade Entropy markets from another interface, such as Hyperliquid’s own app, once your wallet has an Entropy account.
+When you get paid
+Rebates build up on your Entropy profile page. You can claim them once you have at least $5, and payouts usually run every two weeks.
+Terms worth knowing
+A code no longer grants you a tier. Tiers come from your own 30-day volume, starting at $3 million for Tier 2.
+Trading on entropy.io adds a frontend fee that these rebates do not reduce.
+The code is separate from Hyperliquid’s own 4% referral discount.
+Entropy calls the current rates an early bird period, so they can change.
+Entropy’s list of blocked places names the United States and its territories, Ontario, Cuba, Russia, Iran, North Korea, and the Crimea, Sevastopol, Donetsk and Luhansk regions.
+What the person who shared the code earns
+The referrer earns 25% of Entropy’s fee share at Tier 1, 50% at Tier 2, 75% at Tier 3 and 100% at Tier 4. When a referred user trades on entropy.io, a standard referrer also earns 15% of the frontend fee. None of this is added to your cost.
+Is Entropy legit?
+Entropy is a working platform with public documentation. Its markets run on Hyperliquid, its price feeds come from RedStone, and its terms name Bursa Global Inc. as the company behind the site. Those terms also say it does not hold your private keys.
+What you trade are contracts, not shares. A position in OpenAI or Anthropic gives you no ownership and no vote. The contracts use leverage, and a leveraged position can be liquidated.
+Type entropy.io yourself or use the link on this page, and never share your seed phrase. Entropy has not published an airdrop, so do not trade for one.
+Comparing platforms? Our perp DEX fee comparison puts Entropy next to Lighter and Arcus.
+Official sources & documentation
+Entropy Exchange Rebates (tiers and non-stacking rule) — primary platform reference checked December 24, 2026.
+Entropy Exchange Fees — primary platform reference checked December 24, 2026.
+Entropy Frontend Fees — primary platform reference checked December 24, 2026.
+Entropy Restricted Jurisdictions — primary platform reference checked December 24, 2026.
+Entropy Trading Interface — primary platform reference checked December 24, 2026.
+Entropy Legal & Disclaimers — primary platform reference checked December 24, 2026.
+Entropy Terms of Use — primary platform reference checked December 24, 2026.
+
+---
+
+## Ondo Perps Referral Code: 8U1AYP
+URL: https://referrallinks.xyz/blog/ondo-perps-referral-link
+Summary: Use code “8U1AYP” on Ondo Perps and 5% of your perpetual trading fees comes back to you in USDC.
+
+Use code “8U1AYP” on Ondo Perps and 5% of your perpetual trading fees comes back to you in USDC. Here is what Ondo Perps is, how to apply the code, and what the discount does not cover.
+
+Referral code (click to copy)8U1AYP Open Ondo Perps link
+The Ondo Perps referral code is “8U1AYP”. Open the Ondo Perps referral link, or enter the code when you sign up, and 5% of your perpetual trading fees comes back to you in USDC.
+Ondo Perps referral code at a glance
+Item | Detail
+Referral code | “8U1AYP”
+Also called | Invite code or promo code
+Your benefit | 5% off perpetual trading fees
+Paid in | USDC, credited as each order fills
+Base fee (maker / taker) | 0.02% / 0.05%
+Not covered | Hourly funding and spot fees
+Blocked in | United States, Canada, Panama and other listed places
+Terms from Ondo Perps’ documentation and referrals page, checked December 24, 2026.
+What is Ondo Perps?
+Ondo Perps is a platform for perpetual futures on stocks, stock indices, ETFs and commodities such as gold, silver and oil. You can trade U.S. names like NVIDIA and Tesla 24 hours a day, including weekends.
+A perpetual future follows the price of an asset without you owning it. You can go long or short with leverage, and use USDC or supported tokenized stocks as collateral.
+Ondo Perps Beta trading screen on NVDA 15x (captured November 27, 2026). The top bar shows the live funding rate, the order ticket prints the 0.05% base taker fee, and the bottom bar tracks tokenized stock collateral.
+What code “8U1AYP” gives you
+5% of your fees back. It covers both opening and closing a perpetual position.
+Paid straight away. The credit lands in your Perps balance as each order fills, so there is nothing to claim.
+It works with fee tiers. If your volume earns you a lower rate, the 5% is taken after that.
+What 5% back looks like at the base taker fee
+What you trade | Fees you pay | You get back
+Open and close one $10,000 position | $10 | $0.50
+$100,000 in a month | $50 | $2.50
+$1,000,000 in a month | $500 | $25
+How to use the Ondo Perps referral code
+Open the link. Use the Ondo Perps referral link so the code is filled in.
+Create your account. If the code field is empty, enter “8U1AYP”.
+Make a first perpetual trade.
+Look for the USDC credit in your Perps balance.
+Already signed up without a code? The Referrals page in the app has an Activate box. We have not confirmed whether it has a deadline, so add the code before you trade.
+Terms worth knowing
+The full fee is charged first and the 5% is credited back, so the order ticket still shows the standard rate.
+Funding is not discounted. It is paid every hour between traders and can cost more than the fee if you hold a position for long.
+Spot trades on Ondo Perps are not part of the discount.
+Ondo Perps is not available to U.S. persons. Its Terms of Use also list Canada, Panama, Russia, Ukraine, Belarus, Venezuela, Cuba, Iran and several other places.
+Points and the referral code
+Using a code does not stop you from earning Ondo Points. Season 1 has ended, with claims open from December 7 to December 28, 2026, and the points page now lists a Season 2. No value for future points has been published.
+What the person who shared the code earns
+The referrer earns up to 10% of your trading fees and 5% of the points you earn. It comes from Ondo Perps, not from your balance.
+Before you start trading
+Leverage goes up to 25x on some markets, and a leveraged position can be liquidated. Prices can jump when stock markets reopen on Monday, so be careful with positions you hold over a weekend. Check that you are on app.ondoperps.xyz before you sign in.
+Comparing platforms? See our perp DEX fee comparison and tokenized stocks comparison, or look at Arcus, Entropy and xStocks.
+Official sources & documentation
+Ondo Perps Fees and Referral Discounts — primary platform reference checked December 24, 2026.
+Ondo Perps Leverage — primary platform reference checked December 24, 2026.
+Ondo Perps Funding Rates — primary platform reference checked December 24, 2026.
+Ondo Perps Referrals Page — primary platform reference checked December 24, 2026.
+Ondo Perps Terms of Use — primary platform reference checked December 24, 2026.
+
+---
+
+## Arcus Referral Code: REFERRALLINKS
+URL: https://referrallinks.xyz/blog/arcus-referral-link
+Summary: Use code “REFERRALLINKS” on Arcus and you pay 5% less on perpetual maker and taker fees, if your wallet already has perps access.
+
+Use code “REFERRALLINKS” on Arcus and you pay 5% less on perpetual maker and taker fees, if your wallet already has perps access. Here is what Arcus is, how to redeem the code, and what to do if you do not have access yet.
+
+Referral code (click to copy)REFERRALLINKS Open Arcus link
+The Arcus referral code is “REFERRALLINKS”. Open the Arcus referral link, connect a wallet and redeem the code, and you pay 5% less on perpetual maker and taker fees. It works only if your wallet can already trade perps on Arcus, because this code comes without an invite.
+Arcus referral code at a glance
+Item | Detail
+Referral code | “REFERRALLINKS”
+Your benefit | 5% off perpetual maker and taker fees
+Works on | Perpetuals on stocks, commodities, indices and crypto
+Access to perps | Invite-only. This code does not include an invite
+Not covered | The protocol fee and gas on spot stock tokens
+Belongs to | The wallet that redeems it
+Blocked in | United States, United Kingdom, Canada and sanctioned regions
+Terms from Arcus’s fee documentation, checked December 24, 2026.
+What is Arcus?
+Arcus is a decentralized exchange on Robinhood Chain. You can trade perpetual futures on stocks, commodities, indices and crypto, and buy tokenized stocks on its spot market, around the clock.
+You trade from a wallet you control. You can connect one you already use, or create one in the app with an email or social sign-in. Deposits are converted to USDG, the dollar stablecoin Arcus settles in.
+What code “REFERRALLINKS” gives you
+5% off your perpetual fees. It applies to maker and taker fees, and not only on your first trade.
+Nothing to claim. Arcus lowers your rate directly, so the saving is there on each fill.
+No extra cost. Using a code does not raise your fees.
+What 5% off looks like on a $10,000 trade
+Market | Taker fee | With the code
+Stock, commodity and index perps (0.0225%) | $2.25 | $2.13
+Crypto perps (0.045%) | $4.50 | $4.27
+Base-tier rates. Arcus rounds the discounted rate down slightly, and rates fall as your 30-day volume grows.
+Do you need an Arcus invite code?
+For perps, yes. Arcus only opens perps to wallets that have been given access, and an invite code is not the same thing as a referral code:
+An invite code works once and opens perps trading. A trader earns one for every $1 million in perps volume, counting their own trades and those of the people they referred directly.
+A referral code lowers your fees by 5% and can be shared with anyone. If your wallet has no perps access yet, Arcus accepts it only while its owner has an unused invite code and has chosen to give them out.
+Code “REFERRALLINKS” comes without an invite. As of December 24, 2026, the person who shared it has none to give. It works for wallets that can already trade perps and have no referrer yet.
+With a new wallet, Arcus will refuse it, and you need an invite code from another trader. That invite also links your wallet to the trader who gave it, so “REFERRALLINKS” cannot be added afterwards.
+How to use the Arcus referral code
+Open the link. Go to app.arcus.xyz/ref/REFERRALLINKS.
+Connect your wallet. Use the one that already has perps access.
+Click Enable Trading.
+Click Redeem. The code is already filled in, in the field called “Enter Referral or Invite Code”.
+Arcus 4-step Claim Referral Code screen at app.arcus.xyz/ref/REFERRALLINKS (captured November 27, 2026): connect wallet, enable trading, redeem the pre-filled “REFERRALLINKS” code, and confirm the “Receive 5% off on all trading fees” badge.
+Opening the link is not enough. The discount starts only after you click Redeem.
+Terms worth knowing
+The code stays with the wallet that redeemed it. A new wallet has no discount until it redeems a code itself.
+A wallet that already has a referral code cannot switch to another one.
+Wallets with $1 million or more in 30-day volume cannot add a code, so redeem it early.
+Spot stock trades are not part of the documented discount. Two sample quotes we pulled on December 24, 2026 showed a 0.05% protocol fee plus gas.
+Arcus is not available in the United States, the United Kingdom or Canada, and its terms forbid using a VPN to get around that.
+What the person who shared the code earns
+The referrer earns 10% of the trading fee their direct referrals pay, or 15% at the top two fee tiers, plus 3% and 2% from two further levels. It is a share of the fee Arcus already charges. Arcus also runs Season points campaigns, but it has not published a token airdrop or a conversion rate.
+Is Arcus safe?
+Arcus was attacked in November 2026. Someone used an accounting bug to withdraw about $2.23 million. Arcus paused withdrawals, fixed the bug the same night and covered the loss from its own treasury. Its incident report says no user balances were affected.
+That is not a guarantee for next time, so keep only what you need for trading on the platform.
+Check that the address bar reads app.arcus.xyz, and never share your seed phrase. Perpetual futures use leverage, and a leveraged position can be liquidated, so only trade with money you can afford to lose.
+Comparing platforms? See how Arcus fees stack up in our perp DEX fee comparison and tokenized stocks comparison, or look at Ondo Perps and Lighter.
+Official sources & documentation
+Arcus Perpetual Fees and Referrals — primary platform reference checked December 24, 2026.
+Arcus Stock Tokens (spot fees and issuer) — primary platform reference checked December 24, 2026.
+Arcus Onboarding & Deposits — primary platform reference checked December 24, 2026.
+Arcus Terms of Use — primary platform reference checked December 24, 2026.
+Arcus Invite Codes and Referral Registration — primary platform reference checked December 24, 2026.
+Arcus Incident Report: November 9, 2026 — primary platform reference checked December 24, 2026.
+
+---
+
+## pump.fun Referral Code: ReferralLinks
+URL: https://referrallinks.xyz/blog/pump-fun-referral-link
+Summary: Use code “ReferralLinks” on pump.fun and the app fee on every trade drops from 0.45% to 0.40%.
+
+Use code “ReferralLinks” on pump.fun and the app fee on every trade drops from 0.45% to 0.40%. The code only counts once you confirm it in the app, so here are the steps, the deposit match rules, and the risks.
+
+Referral code (click to copy)ReferralLinks Open pump.fun link
+The pump.fun referral code is “ReferralLinks”. Open the pump.fun referral link, confirm the code in the app, and your app fee drops from 0.45% to 0.40% on every trade.
+pump.fun referral code at a glance
+Item | Detail
+Referral code | “ReferralLinks”
+Your benefit | 0.40% app fee instead of 0.45%
+Possible extra | A deposit match, up to the amount shown in your offer
+Where it works | The pump.fun website and mobile app
+Not covered | Pool fees and Solana network fees
+How to apply it | Confirm the code in the app
+Terms from pump.fun’s fee page and program terms, checked December 24, 2026.
+What is pump.fun?
+pump.fun is a Solana app where anyone can create and trade meme coins. New coins appear all day, each with its own page, chart and comments.
+A new coin starts on a bonding curve, which means its price rises as people buy. Once enough has been bought, trading moves to pump.fun’s exchange, PumpSwap. The curve sets the price. It does not make a coin safe.
+What code “ReferralLinks” gives you
+A lower app fee. 0.40% instead of 0.45%, on web and mobile trades.
+A possible deposit match. pump.fun can match your first purchase, up to the maximum shown in your offer.
+No extra cost. The referrer’s share comes out of the fee you already pay.
+What the lower fee saves
+You trade | App fee without a code | App fee with the code
+$100 | $0.45 | $0.40
+$1,000 | $4.50 | $4.00
+$10,000 | $45.00 | $40.00
+Where to enter the pump.fun referral code
+Open the link. Use the pump.fun referral link on your phone or computer.
+Confirm the code. Enter or accept “ReferralLinks” in the app.
+Connect or create a Solana wallet.
+Check the order preview. The app fee should read 0.40%.
+pump.fun invite screen at pump.fun/join/ReferralLinks (captured November 27, 2026; pump.fun auto-localizes interface text by region). Confirm the “ReferralLinks” code box and eligibility disclaimer before installing the app or signing up on web.
+Opening the link does not apply the code by itself. If the preview still shows 0.45%, add the code before you buy.
+How the deposit match works
+The match has stricter rules than the fee discount. The code must be applied within 24 hours of first using the app and before your first card or bank purchase.
+Some offers pay the match in one go. Others release it over five separate trading days. The amount and the rules differ by country, so read the offer in your app first.
+Do promo codes or other codes give you more?
+The app fee is the same with every referral code: 0.40%. pump.fun lists only two rates, 0.45% without a referral code and 0.40% with one, so a page that promises a bigger fee discount is wrong.
+pump.fun also gives out promo codes of its own. A promo code can unlock the deposit match, but it is not a referral code, and a referral code you apply later replaces it. The size of the match comes from the offer in your app.
+Terms worth knowing
+You can use only one referral code, and it cannot be changed later.
+The app fee comes on top of pool fees and Solana fees, which the code does not reduce.
+The deposit match is not open to people in the United Kingdom.
+pump.fun can change the match, the fee and the referrer’s share at any time.
+What the person who shared the code earns
+Part of the app fee on your trades goes to the referrer’s wallet. pump.fun sets the share and can change it. Callout Rewards are a separate program for people who post coin callouts, and inviting someone does not earn them by itself.
+Before you trade
+Most meme coins lose value quickly, and a coin can drop to almost nothing in minutes. Only use money you can afford to lose. Check that you are on pump.fun, and never share your seed phrase. pump.fun has not published an airdrop for using a referral code.
+Comparing apps? fomo trades on nine networks with a 0.45% fee after its code, Binance has lower base fees on larger coins, and our full list of 13 referral codes shows the rest.
+Official sources & documentation
+pump.fun Fees — primary platform reference checked December 24, 2026.
+pump.fun Deposit Match Program Terms — primary platform reference checked December 24, 2026.
+pump.fun Callouts & Callout Rewards Terms — primary platform reference checked December 24, 2026.
+pump.fun Terms and Conditions — primary platform reference checked December 24, 2026.
+
+---
+
+## InfinityName Referral Code: 0x102f…81a5
+URL: https://referrallinks.xyz/blog/infinityname-referral-link
+Summary: Use code “0x102f…81a5” on InfinityName and you pay 12.5% less to mint a domain.
+
+Mint through this referral link and an InfinityName domain costs 12.5% less. The code is a wallet address, “0x102f…81a5”, so here is how to check it, what the name gives you, and what it does not.
+
+Referral link (click to copy)infinityname.com?ref=0x102f…81a5 Open InfinityName link
+The InfinityName referral code is the wallet address “0x102f…81a5”, and it is built into the InfinityName referral link. Open the link, mint a name, and you pay 12.5% less.
+InfinityName referral code at a glance
+Item | Detail
+Referral code | “0x102f…81a5” (in the link)
+Your benefit | 12.5% off the mint price
+Example | 0.00032 ETH becomes 0.00028 ETH
+How long the link counts | 30 days after the first click
+Renewals | None, you pay once
+Networks and endings | .cd on Soneium, .blue on Base, .elysium and .arc
+Terms from InfinityName’s referral page, checked December 24, 2026. The example uses the price in its own calculator.
+What is InfinityName?
+InfinityName sells blockchain names. You pay once and the name is minted to your wallet as an NFT. There is no yearly renewal and no expiry date.
+A regular web domain is rented from a registrar every year. Here you hold the name yourself, and you can keep it, transfer it or sell it like other NFTs.
+InfinityName domain search on Soneium (.cd), captured November 27, 2026, alongside supported network extensions including Base (.blue), Elysium (.elysium), and Arc (.arc).
+What the code gives you
+12.5% off the mint. The discount is taken off at checkout.
+It works on every network InfinityName supports.
+No extra cost. Using a referral link does not raise the price.
+The saving is small in absolute terms. On a 0.00032 ETH name it comes to 0.00004 ETH, so treat it as an extra, not a reason to buy.
+How to use the InfinityName referral code
+Open the link. Use the InfinityName referral link.
+Check the address. The full code is “0x102f479312F69157Df8B804905A20FE5025881a5”.
+Connect a wallet and search for a name.
+Check the price before you mint. It should already include the discount.
+You cannot add a referral after you mint, so open the link first.
+Things to know before you buy
+Prices vary with the length of the name and the network. Gas is extra.
+A name does not automatically work as a website address. That depends on the wallets and browsers that support it.
+It does not give you trademark rights.
+If you lose your wallet, you lose the name. No registrar can restore it.
+What the person who shared the code earns
+The referrer earns 12.5% of the mint price, sent to their wallet in ETH straight after the mint. On a 0.00032 ETH name that is 0.00004 ETH. Because a name is bought once, there is no ongoing commission.
+Before you connect a wallet
+A code that is a wallet address is easy to swap for a lookalike, so compare it character by character. Never share your seed phrase. InfinityName has not published an airdrop.
+OnChainGM uses the same kind of link for its GM fees, and Hey is a social app where your account also lives in your wallet. Our full list of 13 referral codes covers the rest.
+Official sources & documentation
+InfinityName Referral Program Page — primary platform reference checked December 24, 2026.
+InfinityName Platform — primary platform reference checked December 24, 2026.
+
+---
+
+## OnChainGM Referral Code: 0x102f…81a5
+URL: https://referrallinks.xyz/blog/onchaingm-referral-link
+Summary: Use code “0x102f…81a5” on OnChainGM and you pay up to 15% less for a GM, depending on the network.
+
+Send a GM through this referral link and you pay up to 15% less, depending on the network. The code is a wallet address, “0x102f…81a5”, so here is how to use it, what each network charges, and what the referrer earns.
+
+Referral link (click to copy)onchaingm.com?ref=0x102f…81a5 Open OnChainGM link
+The OnChainGM referral code is the wallet address “0x102f…81a5”, and it is built into the OnChainGM referral link. Open the link, send a GM, and you pay up to 15% less.
+OnChainGM referral code at a glance
+Item | Detail
+Referral code | “0x102f…81a5” (in the link)
+Your benefit | 15%, 10% or about 3% off, by network
+Fee on Base, Ethereum and other large networks | $0.10 becomes $0.085
+How long the link counts | 30 days after you click it
+Extra cost | Network gas
+Networks | 78, including testnets
+Terms from OnChainGM’s referral and fee pages, checked December 24, 2026.
+What is OnChainGM?
+OnChainGM lets you send a “GM”, short for good morning, as a small blockchain transaction. Some people send one every day as a small crypto ritual.
+Each GM adds a card to your wallet. The card is soulbound, which means it cannot be sold or moved. You can also deploy simple contracts on several networks from the same app.
+OnChainGM multi-chain interface (captured November 27, 2026), showing all 67 supported networks with separate GM and contract Deploy actions for Base, Soneium, Robinhood Chain, and Ink.
+What the code gives you
+The code lowers the GM fee every time you send one. The size of the discount depends on the network:
+OnChainGM referral discount by network
+Discount | Networks | Examples | Fee before and after
+15% | 19 | Base, Ethereum, Arbitrum, Optimism, BNB Chain, Polygon, Soneium, Ink | $0.10 and $0.085
+10% | 29 | Avalanche, Gnosis, Lens, Sonic, X Layer | 0.10 and 0.09 GHO on Lens
+About 3% | 15 | zkSync, Scroll, Zora, World, Mode | 0.000062 and 0.00006 ETH
+Mainnets only. HyperEVM is also in the 15% group, at $0.12 and $0.102.
+Send your GM on a 15% network to get the full benefit. The live price for each one is in OnChainGM’s fee table.
+How to use the OnChainGM referral code
+Open the link. Use the OnChainGM referral link.
+Check the address. The full code is “0x102f479312F69157Df8B804905A20FE5025881a5”.
+Connect a wallet and pick a network.
+Send your GM. The fee in your wallet should already be the lower one.
+If you send a GM without the link, you pay the full fee, and the discount cannot be added afterwards.
+Terms worth knowing
+The link counts for 30 days. After that, open it again to keep the discount.
+Gas is separate. On a busy network it can cost more than the GM itself.
+A card stays in the wallet you used, so check that you are on the right one.
+OnChainGM has not published an airdrop. A daily GM does not guarantee a reward.
+What the person who shared the code earns
+The referrer earns 10% of the discounted fee you pay, which is $0.0085 on a $0.10 network. It goes to their wallet automatically with each GM. It does not add to your cost.
+Before you connect a wallet
+A code that is a wallet address is easy to swap for a lookalike, so compare it character by character and be careful with links sent in private messages. Never share your seed phrase.
+InfinityName uses the same kind of link for 12.5% off blockchain names, and Hey is a social app on Lens. Our full list of 13 referral codes covers the rest.
+Official sources & documentation
+OnChainGM Network Fees — primary platform reference checked December 24, 2026.
+OnChainGM Referral System — primary platform reference checked December 24, 2026.
+OnChainGM Platform — primary platform reference checked December 24, 2026.
+
+---
+
+## Hey Referral Code: namyleusa
+URL: https://referrallinks.xyz/blog/hey-referral-link
+Summary: Use code “namyleusa” on Hey and the person who shared it can earn Hey Points, while your own costs stay the same.
+
+Join Hey with referral code “namyleusa” and the person who shared it can earn Hey Points, while your own costs stay the same. Here is what Hey is, how the link works, and what posting costs.
+
+Referral link (click to copy)hey.xyz/?ref=namyleusa Open Hey link
+The Hey referral code is “namyleusa”. It is part of the Hey referral link, so opening the link is all you need to do. It does not lower your own costs: it lets the person who invited you earn Hey Points.
+Hey referral code at a glance
+Item | Detail
+Referral code | “namyleusa”
+Your benefit | None, your costs stay the same
+Referrer’s benefit | 5 Hey Points per eligible referral
+Cost of a post | 0.09 GHO, plus gas
+Likes | Free
+You need | A wallet with some GHO on Lens Chain
+Terms from Hey’s announcement and Social Payment page, checked December 24, 2026. GHO is a stablecoin pegged to the U.S. dollar.
+What is Hey?
+Hey is a social app built on Lens. You post, comment, repost and follow people, much like on other social networks, but your account belongs to your wallet and your posts are recorded on a blockchain.
+That means your Lens account also works in other Lens apps, and Hey never holds your keys or your funds.
+Hey Lens client desktop feed at hey.xyz (captured November 27, 2026; guest UI auto-localizes by region), showing wallet-based navigation, communities, and Daily Hey points tasks.
+What you get when you join
+You can earn from replies. In the main feed, half of the 0.09 GHO that someone pays to comment on, repost or quote your post goes to you.
+You keep your account. It is tied to your wallet, not to one app.
+Hey Points. Hey counts activity in points and shows a leaderboard. It has not published a cash value for them.
+What actions cost on Hey
+Action | You pay | Where it goes
+New post | 0.09 GHO | Protocol treasury
+Comment, repost or quote | 0.09 GHO | Half to the author, half to the treasury
+Like | Free | –
+Main feed. Community feeds split the same amount with the community owner. Gas is extra.
+How to use the Hey referral code
+Open the link. The address should end in ref=namyleusa: Hey referral link.
+Connect your wallet and create your Lens account.
+Finish the sign-up steps.
+Make a first paid action, such as a comment, repost or quote. That is when the referral counts.
+If you already have a Lens account, you can log in with it, but a referral link cannot claim an existing account.
+Things to know before you post
+Posts are permanent. You may be able to hide one in the app, but the on-chain record stays.
+Your wallet can ask you to confirm twice for one post. Read each prompt before you approve it.
+A failed post can still cost gas.
+The wallet shows the exact amount before you confirm.
+What the person who shared the code earns
+Hey pays the referrer 5 Hey Points for each eligible referral, once per invited user. Only active Basic, Pro or Ultra members qualify, and inviting yourself does not count.
+Before you connect a wallet
+Type hey.xyz yourself or use the link on this page, and never share your seed phrase. Hey has not published an airdrop. If one is announced, it will be on hey.xyz.
+Looking for a code that lowers your costs? OnChainGM and InfinityName both cut their fee. Polymarket is another program that pays only the person who shares the code, and our full list of 13 referral codes shows the rest.
+Official sources & documentation
+Hey Referral Program Announcement — primary platform reference checked December 24, 2026.
+Hey Social Payment — primary platform reference checked December 24, 2026.
+Lens Protocol Official Documentation — primary platform reference checked December 24, 2026.
+Hey Social Client — primary platform reference checked December 24, 2026.
+
+---
+
+## fomo Referral Code: BigRightAphid
+URL: https://referrallinks.xyz/blog/fomo-referral-link
+Summary: Use code “BigRightAphid” on fomo before your first trade and the standard spot fee drops from 0.50% to 0.45%.
+
+Use code “BigRightAphid” on fomo before your first trade and the standard spot fee drops from 0.50% to 0.45%. Here is what fomo is, how to apply the code, and what the discount does not cover.
+
+Referral code (click to copy)BigRightAphid Open fomo link
+The fomo referral code is “BigRightAphid”. Sign up through the fomo referral link, or enter the code before your first trade, and the standard spot fee drops from 0.50% to 0.45%.
+fomo referral code at a glance
+Item | Detail
+Referral code | “BigRightAphid”
+Also called | Invite code or promo code
+Your benefit | 10% off the standard spot fee
+Spot fee | 0.50% becomes 0.45%
+Not discounted | Tokens on the 0.05% rate, fixed minimums on small Solana trades, and perpetuals
+Deadline | Before your first trade
+Networks | Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium and Ink
+Terms from fomo’s help center, checked December 24, 2026.
+What is fomo?
+fomo is a social trading app. You see what other traders are buying and read why, then decide for yourself. It works on nine networks from one cash balance, so there is no bridging between chains.
+You can sign up with an email or Apple ID and pay in with Apple Pay, a debit card or crypto. Following a trader does not copy their trades. You place every order yourself.
+What code “BigRightAphid” gives you
+10% off the standard fee. It applies to your spot trades automatically.
+It covers all nine networks. The 0.50% standard rate is the same on each of them.
+No extra cost. The referrer’s share comes out of the fee you already pay.
+What the code saves on a trade
+Trade size | Standard fee | With the code
+$200 | $1.00 | $0.90
+$1,000 | $5.00 | $4.50
+$10,000 | $50.00 | $45.00
+fomo’s own fee only. Outside Solana you also pay network fees, and Solana trades under 190 USDC can fall under a fixed minimum.
+How to use the fomo referral code
+Open the link. Use the fomo referral link on the web, or install the app.
+Log in. If the app asks for a code, enter “BigRightAphid”.
+Open the Rewards screen and check that a referrer is shown.
+Then make your first trade.
+fomo platform entry screen opened via fomo.family/r/BigRightAphid (captured November 27, 2026), showing Crypto, Memecoins, and Perps sections alongside web login and iOS/Android app links.
+After your first trade there is no way to add a code, and a referrer that is already recorded cannot be changed.
+Do fomo codes for 50% or 100% off work?
+No. fomo lists one discount for people who use a referral code: 10%. It takes the standard fee from 0.50% to 0.45%. On December 24, 2026, we found pages advertising codes for 25%, 50% and even 100% off. fomo’s referral rules have no such rate.
+The code you enter is saved for good, so check the fee on the order screen before your first trade.
+Terms worth knowing
+Select major tokens already have a lowered fee of 0.05%, and the code does not change it.
+Perpetuals are priced separately: up to 0.05% of position size to fomo, plus Hyperliquid’s fee.
+Perpetuals are not available to U.S. persons.
+fomo can change its fees and referral terms at any time. The order screen shows the rate that applies.
+What the person who shared the code earns
+The referrer earns 25% of the fees on every spot trade their referrals make. fomo also runs an affiliate program, by application, with higher rates. Neither adds to what you pay.
+Is fomo legit?
+fomo is a real app run by FOMO Labs Inc., a Delaware company. Your wallet is non-custodial: fomo says it cannot move or access your tokens, and you can export your private key.
+That does not make the tokens safe. Much of what appears in the feed is new and thinly traded, and a token with no warning label is not automatically safe. Start with a small amount, check that you are on fomo.family before you sign in, and never give your private key to anyone, even if they say they work for fomo. fomo has not published an airdrop.
+Comparing apps? See pump.fun for Solana meme coins, Binance for lower base fees, or our full list of 13 referral codes.
+Official sources & documentation
+fomo Help Center: How referral codes and fee discounts work — primary platform reference checked December 24, 2026.
+fomo Help Center: Trading fees on fomo — primary platform reference checked December 24, 2026.
+fomo Help Center: Supported chains — primary platform reference checked December 24, 2026.
+fomo Help Center: Perps trading fees — primary platform reference checked December 24, 2026.
+fomo Terms of Service (FOMO Labs Inc.) — primary platform reference checked December 24, 2026.
+fomo Help Center: How fomo keeps your crypto secure — primary platform reference checked December 24, 2026.
+
+---
+
+## Metric Referral Code: referrallinks
+URL: https://referrallinks.xyz/blog/metric-referral-link
+Summary: Use code “referrallinks” on Metric and you can earn up to 10% more points, depending on the tier of the account that shared it.
+
+Use code “referrallinks” on Metric and you may earn a boost on your points, depending on the tier of the account that shared it. Here is what Metric is, what each tier pays, and what a swap really costs.
+
+Referral code (click to copy)referrallinks Open Metric link
+The Metric referral code is “referrallinks”. Open the Metric referral link, or enter the code in the app, and you can earn up to 10% more points. How much depends on the tier of the account that owns the code.
+Metric referral code at a glance
+Item | Detail
+Referral code | “referrallinks”
+Also called | Invite code or promo code
+Your benefit | 0%, 7% or 10% more points, by the referrer’s tier
+Trading fee | None, the cost is inside the price you are quoted
+Points shared out | 1,000,000 every week
+Can you change the code later? | No
+Networks | Ethereum, BNB Smart Chain, Robinhood Chain and Base
+Terms from Metric’s documentation, checked December 24, 2026.
+What is Metric?
+Metric is a decentralized exchange where you swap tokens straight from your wallet. It covers crypto as well as tokenized stocks, gold and currencies.
+Most exchanges of this kind set prices from the tokens in their own pools. Metric’s pools follow outside price feeds instead, so the price can move before anyone trades. You see the full price in the quote, and nothing is added when the swap goes through.
+Metric swap screen after visiting app.metric.xyz/r/referrallinks (captured November 27, 2026). Note the explicit “METRIC TAKES NO FRONT END FEES” notice directly under the swap button alongside the Pools and Points tabs.
+What code “referrallinks” gives you
+Metric rewards activity with points, and a code can raise the points you earn. The boost is set by the tier of the account that shared it:
+Metric referral tiers
+Referrer’s tier | Your boost | Referrer’s bonus
+Aquamarine (default) | None | 6.7%
+Diamond (2,000 points) | 7% | 10%
+Aether (10,000 points) | 10% | 12%
+The app shows the boost before you confirm. Check it first, because a code from a default-tier account adds nothing to your points.
+How to use the Metric referral code
+Open the link. Use the Metric referral link, or enter “referrallinks” in the app.
+Connect your wallet.
+Check the boost that the app shows for the code.
+Confirm. The referral is then fixed.
+Points come from trading, adding liquidity, running pools and inviting users. A referral cannot be changed once it is applied.
+When you get your points
+Points are added automatically, so there is nothing to claim. Each week runs until Wednesday at 12:00 UTC, and the points arrive on Thursday.
+Terms worth knowing
+Points have no published cash or token value. Metric has not announced an airdrop.
+Metric can adjust points it has already given out, and it updates the rules regularly.
+A swap still has a cost: the gap between the quoted price and the reference price. Metric keeps 15% of that by default.
+Adding liquidity is different from swapping. Metric warns that you can lose your entire deposit.
+What the person who shared the code earns
+The referrer gets a bonus on the points their referred users earn: 6.7%, 10% or 12%, depending on their own tier. It is paid in points, not cash.
+Before you connect a wallet
+Check that the address bar reads app.metric.xyz, and never share your seed phrase. If someone promises a reward that is not in the table above, treat it as false until you see it in the app.
+Prefer a code that lowers your fees? Arcus also runs on Robinhood Chain and takes 5% off for wallets that already have perps access. xStocks is another program that pays in points, and our full list of 13 referral codes compares them all.
+Official sources & documentation
+Metric Referrals — primary platform reference checked December 24, 2026.
+Metric Points — primary platform reference checked December 24, 2026.
+Metric Fees — primary platform reference checked December 24, 2026.
+Metric Supported Chains & Deployments — primary platform reference checked December 24, 2026.
+Metric DEX Application — primary platform reference checked December 24, 2026.
+
+---
